@@ -11,9 +11,9 @@
         "test": "vitest run --config vitest.config.ts"
     },
     "devDependencies": {
-        "@nx/devkit": "24.0.6",
+        "@nx/devkit": "24.1.1",
         "@types/node": "26.6.6",
-        "nx": "24.0.6",
+        "nx": "24.1.1",
         "typedoc": "0.28.20",
         "typedoc-plugin-markdown": "4.14.1",
         "typescript": "6.0.3",
