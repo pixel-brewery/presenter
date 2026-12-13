@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-vue",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "module",
     "description": "Vue 3 adapter for the Pixel Brewery Presenter runtime: Vue-reactive presenters, commands and the v-command directive.",
     "license": "MIT",
@@ -19,8 +19,8 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "0.1.0",
-        "@pixel-brewery/presenter-core": "0.1.0"
+        "@pixel-brewery/presenter-browser": "0.1.1",
+        "@pixel-brewery/presenter-core": "0.1.1"
     },
     "peerDependencies": {
         "rxjs": "^7.8.0",

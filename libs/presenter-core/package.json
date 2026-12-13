@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-core",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "module",
     "description": "Framework-neutral Model-View-Presenter runtime: presenters, commands, behaviors and trackable signals behind a reactivity port.",
     "license": "MIT",

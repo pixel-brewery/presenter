@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-signals",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "module",
     "description": "Preact Signals reactivity for the Pixel Brewery Presenter React, Preact and Svelte adapters.",
     "license": "MIT",
@@ -19,7 +19,7 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-core": "0.1.0",
+        "@pixel-brewery/presenter-core": "0.1.1",
         "@preact/signals-core": "^1.15.0"
     },
     "nx": {
