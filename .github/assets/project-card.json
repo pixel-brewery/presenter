@@ -13,14 +13,14 @@
         "format": "webp",
         "width": 960,
         "height": 540,
-        "alt": "Presenter's vermilion view-and-presenter mark beside an ivory ceramic frame holding a vermilion model dot in front of a frosted glass card."
+        "alt": "Presenter's vermilion mark of a view frame, a presenter diamond and a model dot on a diagonal, beside an ivory ceramic frame, a vermilion presenter diamond and a frosted glass model sphere in the same order."
     },
     "icon": {
         "file": "presenter-icon.png",
         "format": "png",
         "width": 512,
         "height": 512,
-        "alt": "A vermilion rounded frame with a dot, in front of a solid vermilion rounded card, on a transparent background."
+        "alt": "A vermilion rounded view frame, a vermilion presenter diamond and a vermilion model dot on a diagonal, each separate, on a transparent background."
     },
     "artwork": {
         "kind": "illustration",
@@ -32,6 +32,6 @@
             "source/hero.html",
             "source/scene.css"
         ],
-        "prompt": "A 16:9 portfolio card with a warm white studio background, a black Presenter wordmark and a flat vermilion #D9482B mark of a framed view holding a model dot in front of a presenter card. On the right, an ivory ceramic frame holds a vermilion model dot in front of a frosted glass card. Use the Cursor and Remote cards for the series composition, materials and light."
+        "prompt": "A 16:9 portfolio card with a warm white studio background, a black Presenter wordmark and a flat vermilion #D9482B mark of the Model-View-Presenter triad: a view frame, a presenter diamond and a model dot on a diagonal, with the presenter between view and model. On the right, the same triad in material: an ivory ceramic view frame, a glazed vermilion presenter diamond and a frosted glass model sphere. Use the Cursor and Remote cards for the series composition, materials and light."
     }
 }
