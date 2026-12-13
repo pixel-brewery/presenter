@@ -19,9 +19,9 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "workspace:*",
-        "@pixel-brewery/presenter-core": "workspace:*",
-        "@pixel-brewery/presenter-signals": "workspace:*",
+        "@pixel-brewery/presenter-browser": "0.1.0",
+        "@pixel-brewery/presenter-core": "0.1.0",
+        "@pixel-brewery/presenter-signals": "0.1.0",
         "@preact/signals-core": "^1.15.0"
     },
     "peerDependencies": {
