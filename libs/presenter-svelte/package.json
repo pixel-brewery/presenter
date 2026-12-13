@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-svelte",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "module",
     "description": "Svelte 5 adapter for Pixel Brewery Presenter: rune-tracked presenter signals, view presenter lifecycle and command actions and attachments.",
     "license": "MIT",
@@ -19,9 +19,9 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "0.1.0",
-        "@pixel-brewery/presenter-core": "0.1.0",
-        "@pixel-brewery/presenter-signals": "0.1.0",
+        "@pixel-brewery/presenter-browser": "0.1.1",
+        "@pixel-brewery/presenter-core": "0.1.1",
+        "@pixel-brewery/presenter-signals": "0.1.1",
         "@preact/signals-core": "^1.15.0"
     },
     "peerDependencies": {

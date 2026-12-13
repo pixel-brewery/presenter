@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-browser",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "module",
     "description": "Framework-neutral DOM command binding for Pixel Brewery Presenter adapters.",
     "license": "MIT",
@@ -19,7 +19,7 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-core": "0.1.0"
+        "@pixel-brewery/presenter-core": "0.1.1"
     },
     "nx": {
         "name": "presenter-browser",
