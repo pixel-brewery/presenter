@@ -1,0 +1,11 @@
+{
+    "extends": "../../../tsconfig.base.json",
+    "compilerOptions": {
+        "types": ["node"],
+        "noEmit": true,
+        "skipLibCheck": true
+    },
+    "include": ["src/**/*.ts", "vitest.config.ts"],
+    // The ported GitHub release-automation specs exercise untyped native .mjs modules; Vitest runs them.
+    "exclude": ["src/lib/github/*.spec.ts"]
+}

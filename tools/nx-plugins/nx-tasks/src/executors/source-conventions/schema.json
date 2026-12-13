@@ -1,0 +1,18 @@
+{
+    "$schema": "https://json-schema.org/schema",
+    "version": 2,
+    "title": "Source conventions",
+    "type": "object",
+    "properties": {
+        "scopes": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[\\w-]+$" },
+            "minItems": 1,
+            "uniqueItems": true,
+            "default": ["libs", "tools"],
+            "description": "Top-level workspace directories whose TypeScript sources are checked."
+        }
+    },
+    "required": ["scopes"],
+    "additionalProperties": false
+}

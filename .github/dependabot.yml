@@ -1,0 +1,43 @@
+# Green Dependabot pull requests merge automatically: .github/workflows/dependabot-merge.yml
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    rebase-strategy: auto
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore(deps)
+      prefix-development: chore(deps-dev)
+    groups:
+      angular-updates:
+        patterns: ['@angular/*', '@angular-devkit/*', '@schematics/angular']
+      nx-updates:
+        patterns: ['@nx/*', nx]
+      vitest-updates:
+        patterns: [vitest, '@vitest/*', jsdom]
+      typedoc-updates:
+        patterns: [typedoc, 'typedoc-plugin-*']
+      react-updates:
+        patterns: [react, react-dom, '@types/react', '@types/react-dom']
+      preact-updates:
+        patterns: [preact, '@preact/*']
+      svelte-updates:
+        patterns: [svelte, '@sveltejs/*']
+      pixel-brewery-mosaik:
+        patterns: ['@pixel-brewery/mosaik-*']
+
+  - package-ecosystem: github-actions
+    directory: /
+    rebase-strategy: auto
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore(ci)
+    groups:
+      github-actions-updates:
+        patterns: ['*']

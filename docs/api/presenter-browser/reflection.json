@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": "2.0",
+  "id": 0,
+  "name": "@pixel-brewery/presenter-browser",
+  "variant": "project",
+  "kind": 1,
+  "flags": {},
+  "children": [
+    {
+      "id": 1,
+      "name": "CommandBinding",
+      "variant": "declaration",
+      "kind": 128,
+      "flags": {
+        "isPublic": true
+      },
+      "comment": {
+        "summary": [
+          {
+            "kind": "text",
+            "text": "Binds commands to the events of one host element, independent of any UI framework."
+          }
+        ],
+        "blockTags": [
+          {
+            "tag": "@remarks",
+            "content": [
+              {
+                "kind": "text",
+                "text": "The binding is an explicit event-to-command map rather than one command per event, so a single\nelement can answer several events without stacking bindings. Modifier syntax such as\n"
+              },
+              {
+                "kind": "code",
+                "text": "`keydown.enter`"
+              },
+              {
+                "kind": "text",
+                "text": " is rejected: plain DOM listeners are attached, and a modifier event would silently\nnever fire.\n\nThe command parameter is resolved in order: an explicit "
+              },
+              {
+                "kind": "code",
+                "text": "`parameter`"
+              },
+              {
+                "kind": "text",
+                "text": " wins, then "
+              },
+              {
+                "kind": "code",
+                "text": "`parameterFromEvent`"
+              },
+              {
+                "kind": "text",
+                "text": ",\nthen the "
+              },
+              {
+                "kind": "code",
+                "text": "`detail`"
+              },
+              {
+                "kind": "text",
+                "text": " of a "
+              },
+              {
+                "kind": "code",
+                "text": "`CustomEvent`"
+              },
+              {
+                "kind": "text",
+                "text": ", and finally the event itself. The default action is prevented\nand propagation stopped before the gate is checked, both unless disabled through the options.\n\nA "
+              },
+              {
+                "kind": "code",
+                "text": "`click`"
+              },
+              {
+                "kind": "text",
+                "text": " command that cannot execute disables its host, so a click is never swallowed silently.\nFramework adapters call "
+              },
+              {
+                "kind": "inline-tag",
+                "tag": "@link",
+                "text": "CommandBinding.update",
+                "target": 18
+              },
+              {
+                "kind": "text",
+                "text": " when the bindings change and\n"
+              },
+              {
+                "kind": "inline-tag",
+                "tag": "@link",
+                "text": "CommandBinding.reflectDisabledState",
+                "target": 21
+              },
+              {
+                "kind": "text",
+                "text": " from a reactive effect, so the host follows\n"
+              },
+              {
+                "kind": "code",
+                "text": "`canExecute`"
+              },
+              {
+                "kind": "text",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "tag": "@example",
+            "content": [
+              {
+                "kind": "code",
+                "text": "```typescript\nconst binding = new CommandBinding(button, () => ({ parameter: order }));\nbinding.update({ click: presenter.saveCommand });\n```"
+              }
+            ]
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": 16,
+          "name": "bindings",
+          "variant": "declaration",
+          "kind": 262144,
+          "flags": {
+            "isPublic": true
+          },
+          "getSignature": {
+            "id": 17,
+            "name": "bindings",
+            "variant": "signature",
+            "kind": 524288,
+            "flags": {
+              "isPublic": true
+            },
+            "comment": {
+              "summary": [
+                {
+                  "kind": "text",
+                  "text": "The bindings currently attached."
+                }
+              ]
+            },
+            "type": {
+              "type": "reference",
+              "target": 42,
+              "name": "CommandBindings",
+              "package": "@pixel-brewery/presenter-browser"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "name": "constructor",
+          "variant": "declaration",
+          "kind": 512,
+          "flags": {
+            "isPublic": true
+          },
+          "signatures": [
+            {
+              "id": 3,
+              "name": "CommandBinding",
+              "variant": "signature",
+              "kind": 16384,
+              "flags": {
+                "isPublic": true
+              },
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "Constructs a new instance of the "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`CommandBinding`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " class."
+                  }
+                ]
+              },
+              "parameters": [
+                {
+                  "id": 4,
+                  "name": "element",
+                  "variant": "param",
+                  "kind": 32768,
+                  "flags": {},
+                  "comment": {
+                    "summary": [
+                      {
+                        "kind": "text",
+                        "text": "The host element the listeners are attached to."
+                      }
+                    ]
+                  },
+                  "type": {
+                    "type": "reference",
+                    "target": {
+                      "packageName": "typescript",
+                      "packagePath": "lib/lib.dom.d.ts",
+                      "qualifiedName": "HTMLElement"
+                    },
+                    "name": "HTMLElement",
+                    "package": "typescript"
+                  }
+                },
+                {
+                  "id": 5,
+                  "name": "readOptions",
+                  "variant": "param",
+                  "kind": 32768,
+                  "flags": {},
+                  "comment": {
+                    "summary": [
+                      {
+                        "kind": "text",
+                        "text": "Reads the current options; called for every event and disabled-state reflection."
+                      }
+                    ]
+                  },
+                  "type": {
+                    "type": "reflection",
+                    "declaration": {
+                      "id": 6,
+                      "name": "__type",
+                      "variant": "declaration",
+                      "kind": 65536,
+                      "flags": {},
+                      "signatures": [
+                        {
+                          "id": 7,
+                          "name": "__type",
+                          "variant": "signature",
+                          "kind": 4096,
+                          "flags": {},
+                          "type": {
+                            "type": "reference",
+                            "target": 43,
+                            "name": "ICommandBindingOptions",
+                            "package": "@pixel-brewery/presenter-browser"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "defaultValue": "..."
+                },
+                {
+                  "id": 8,
+                  "name": "errorSource",
+                  "variant": "param",
+                  "kind": 32768,
+                  "flags": {},
+                  "comment": {
+                    "summary": [
+                      {
+                        "kind": "text",
+                        "text": "Name that prefixes validation errors, typically the adapter's binding name."
+                      }
+                    ]
+                  },
+                  "type": {
+                    "type": "intrinsic",
+                    "name": "string"
+                  },
+                  "defaultValue": "'CommandBinding'"
+                }
+              ],
+              "type": {
+                "type": "reference",
+                "target": 1,
+                "name": "CommandBinding",
+                "package": "@pixel-brewery/presenter-browser"
+              }
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "dispose",
+          "variant": "declaration",
+          "kind": 2048,
+          "flags": {
+            "isPublic": true
+          },
+          "signatures": [
+            {
+              "id": 25,
+              "name": "dispose",
+              "variant": "signature",
+              "kind": 4096,
+              "flags": {
+                "isPublic": true
+              },
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "Removes every listener this binding attached."
+                  }
+                ]
+              },
+              "type": {
+                "type": "intrinsic",
+                "name": "void"
+              }
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "name": "reflectDisabledState",
+          "variant": "declaration",
+          "kind": 2048,
+          "flags": {
+            "isPublic": true
+          },
+          "signatures": [
+            {
+              "id": 22,
+              "name": "reflectDisabledState",
+              "variant": "signature",
+              "kind": 4096,
+              "flags": {
+                "isPublic": true
+              },
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "Disables a host whose "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`click`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " command cannot execute, combined with the element's own disabled\noption. Hosts without a "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`disabled`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " property and bindings without "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`click`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " are left untouched."
+                  }
+                ],
+                "blockTags": [
+                  {
+                    "tag": "@remarks",
+                    "content": [
+                      {
+                        "kind": "text",
+                        "text": "Reads "
+                      },
+                      {
+                        "kind": "code",
+                        "text": "`canExecute()`"
+                      },
+                      {
+                        "kind": "text",
+                        "text": " of the "
+                      },
+                      {
+                        "kind": "code",
+                        "text": "`click`"
+                      },
+                      {
+                        "kind": "text",
+                        "text": " command, so calling this from a reactive effect re-runs it\nwhen the gate changes."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "parameters": [
+                {
+                  "id": 23,
+                  "name": "bindings",
+                  "variant": "param",
+                  "kind": 32768,
+                  "flags": {},
+                  "comment": {
+                    "summary": [
+                      {
+                        "kind": "text",
+                        "text": "The bindings to reflect; defaults to the bindings last passed to "
+                      },
+                      {
+                        "kind": "inline-tag",
+                        "tag": "@link",
+                        "text": "CommandBinding.update",
+                        "target": 18
+                      },
+                      {
+                        "kind": "text",
+                        "text": "."
+                      }
+                    ]
+                  },
+                  "type": {
+                    "type": "reference",
+                    "target": 42,
+                    "name": "CommandBindings",
+                    "package": "@pixel-brewery/presenter-browser"
+                  },
+                  "defaultValue": "..."
+                }
+              ],
+              "type": {
+                "type": "intrinsic",
+                "name": "void"
+              }
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "update",
+          "variant": "declaration",
+          "kind": 2048,
+          "flags": {
+            "isPublic": true
+          },
+          "signatures": [
+            {
+              "id": 19,
+              "name": "update",
+              "variant": "signature",
+              "kind": 4096,
+              "flags": {
+                "isPublic": true
+              },
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "Validates the bindings and replaces every attached listener with listeners for them."
+                  }
+                ],
+                "blockTags": [
+                  {
+                    "tag": "@throws",
+                    "content": [
+                      {
+                        "kind": "text",
+                        "text": "Error when an event name contains modifier syntax ("
+                      },
+                      {
+                        "kind": "code",
+                        "text": "`.`"
+                      },
+                      {
+                        "kind": "text",
+                        "text": "); the previous listeners stay attached."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "parameters": [
+                {
+                  "id": 20,
+                  "name": "bindings",
+                  "variant": "param",
+                  "kind": 32768,
+                  "flags": {},
+                  "comment": {
+                    "summary": [
+                      {
+                        "kind": "text",
+                        "text": "The event-to-command bindings to attach."
+                      }
+                    ]
+                  },
+                  "type": {
+                    "type": "reference",
+                    "target": 42,
+                    "name": "CommandBindings",
+                    "package": "@pixel-brewery/presenter-browser"
+                  }
+                }
+              ],
+              "type": {
+                "type": "intrinsic",
+                "name": "void"
+              }
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "Constructors",
+          "children": [
+            2
+          ]
+        },
+        {
+          "title": "Accessors",
+          "children": [
+            16
+          ]
+        },
+        {
+          "title": "Methods",
+          "children": [
+            24,
+            21,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "CommandBindings",
+      "variant": "declaration",
+      "kind": 2097152,
+      "flags": {
+        "isPublic": true
+      },
+      "comment": {
+        "summary": [
+          {
+            "kind": "text",
+            "text": "Event-to-command map of a host element, for example "
+          },
+          {
+            "kind": "code",
+            "text": "`{ click: save, revealed: reveal }`"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ]
+      },
+      "type": {
+        "type": "reference",
+        "target": {
+          "packageName": "typescript",
+          "packagePath": "lib/lib.es5.d.ts",
+          "qualifiedName": "Readonly"
+        },
+        "typeArguments": [
+          {
+            "type": "reference",
+            "target": {
+              "packageName": "typescript",
+              "packagePath": "lib/lib.es5.d.ts",
+              "qualifiedName": "Record"
+            },
+            "typeArguments": [
+              {
+                "type": "intrinsic",
+                "name": "string"
+              },
+              {
+                "type": "reference",
+                "target": {
+                  "packageName": "@pixel-brewery/presenter-core",
+                  "packagePath": "src/commands/Command.ts",
+                  "qualifiedName": "Command"
+                },
+                "typeArguments": [
+                  {
+                    "type": "intrinsic",
+                    "name": "unknown"
+                  }
+                ],
+                "name": "Command",
+                "package": "@pixel-brewery/presenter-core"
+              }
+            ],
+            "name": "Record",
+            "package": "typescript"
+          }
+        ],
+        "name": "Readonly",
+        "package": "typescript"
+      }
+    },
+    {
+      "id": 43,
+      "name": "ICommandBindingOptions",
+      "variant": "declaration",
+      "kind": 256,
+      "flags": {
+        "isPublic": true
+      },
+      "comment": {
+        "summary": [
+          {
+            "kind": "text",
+            "text": "Per-element settings that shape how a "
+          },
+          {
+            "kind": "code",
+            "text": "`CommandBinding`"
+          },
+          {
+            "kind": "text",
+            "text": " resolves parameters and handles events."
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": 51,
+          "name": "disabled",
+          "variant": "declaration",
+          "kind": 1024,
+          "flags": {
+            "isPublic": true,
+            "isOptional": true,
+            "isReadonly": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "The element's own disabled state; the host is disabled while it is "
+              },
+              {
+                "kind": "code",
+                "text": "`true`"
+              },
+              {
+                "kind": "text",
+                "text": " or the "
+              },
+              {
+                "kind": "code",
+                "text": "`click`"
+              },
+              {
+                "kind": "text",
+                "text": " command\ncannot execute."
+              }
+            ]
+          },
+          "type": {
+            "type": "union",
+            "types": [
+              {
+                "type": "intrinsic",
+                "name": "boolean"
+              },
+              {
+                "type": "literal",
+                "value": null
+              }
+            ]
+          }
+        },
+        {
+          "id": 44,
+          "name": "parameter",
+          "variant": "declaration",
+          "kind": 1024,
+          "flags": {
+            "isPublic": true,
+            "isOptional": true,
+            "isReadonly": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "A fixed parameter that overrides whatever the event carries; "
+              },
+              {
+                "kind": "code",
+                "text": "`null`"
+              },
+              {
+                "kind": "text",
+                "text": " and "
+              },
+              {
+                "kind": "code",
+                "text": "`undefined`"
+              },
+              {
+                "kind": "text",
+                "text": " fall through\nto the event."
+              }
+            ]
+          },
+          "type": {
+            "type": "intrinsic",
+            "name": "unknown"
+          }
+        },
+        {
+          "id": 45,
+          "name": "parameterFromEvent",
+          "variant": "declaration",
+          "kind": 1024,
+          "flags": {
+            "isPublic": true,
+            "isOptional": true,
+            "isReadonly": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "Derives the command parameter from the event when no fixed parameter is set."
+              }
+            ]
+          },
+          "type": {
+            "type": "reflection",
+            "declaration": {
+              "id": 46,
+              "name": "__type",
+              "variant": "declaration",
+              "kind": 65536,
+              "flags": {},
+              "signatures": [
+                {
+                  "id": 47,
+                  "name": "__type",
+                  "variant": "signature",
+                  "kind": 4096,
+                  "flags": {},
+                  "parameters": [
+                    {
+                      "id": 48,
+                      "name": "event",
+                      "variant": "param",
+                      "kind": 32768,
+                      "flags": {},
+                      "type": {
+                        "type": "intrinsic",
+                        "name": "unknown"
+                      }
+                    }
+                  ],
+                  "type": {
+                    "type": "intrinsic",
+                    "name": "unknown"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": 49,
+          "name": "preventDefault",
+          "variant": "declaration",
+          "kind": 1024,
+          "flags": {
+            "isPublic": true,
+            "isOptional": true,
+            "isReadonly": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "Whether the default browser behavior of the event is prevented. Defaults to "
+              },
+              {
+                "kind": "code",
+                "text": "`true`"
+              },
+              {
+                "kind": "text",
+                "text": "."
+              }
+            ]
+          },
+          "type": {
+            "type": "intrinsic",
+            "name": "boolean"
+          }
+        },
+        {
+          "id": 50,
+          "name": "stopPropagation",
+          "variant": "declaration",
+          "kind": 1024,
+          "flags": {
+            "isPublic": true,
+            "isOptional": true,
+            "isReadonly": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "Whether the event stops propagating. Defaults to "
+              },
+              {
+                "kind": "code",
+                "text": "`true`"
+              },
+              {
+                "kind": "text",
+                "text": "."
+              }
+            ]
+          },
+          "type": {
+            "type": "intrinsic",
+            "name": "boolean"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "title": "Properties",
+          "children": [
+            51,
+            44,
+            45,
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "readLocationPath",
+      "variant": "declaration",
+      "kind": 64,
+      "flags": {
+        "isPublic": true
+      },
+      "signatures": [
+        {
+          "id": 53,
+          "name": "readLocationPath",
+          "variant": "signature",
+          "kind": 4096,
+          "flags": {
+            "isPublic": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "Reads the path of the current browser location, for a "
+              },
+              {
+                "kind": "code",
+                "text": "`ViewMentionRegistry`"
+              },
+              {
+                "kind": "text",
+                "text": " outside a router."
+              }
+            ],
+            "blockTags": [
+              {
+                "tag": "@remarks",
+                "content": [
+                  {
+                    "kind": "text",
+                    "text": "Returns an empty string where no "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`location`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " global exists, for example during server rendering."
+                  }
+                ]
+              },
+              {
+                "tag": "@returns",
+                "content": [
+                  {
+                    "kind": "text",
+                    "text": "The current "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`pathname`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": ", or an empty string without a browser location."
+                  }
+                ]
+              }
+            ]
+          },
+          "type": {
+            "type": "intrinsic",
+            "name": "string"
+          }
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "title": "Classes",
+      "children": [
+        1
+      ]
+    },
+    {
+      "title": "Interfaces",
+      "children": [
+        43
+      ]
+    },
+    {
+      "title": "Type Aliases",
+      "children": [
+        42
+      ]
+    },
+    {
+      "title": "Functions",
+      "children": [
+        52
+      ]
+    }
+  ],
+  "packageName": "@pixel-brewery/presenter-browser",
+  "symbolIdMap": {
+    "0": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/index.ts",
+      "qualifiedName": ""
+    },
+    "1": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding"
+    },
+    "2": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.__constructor"
+    },
+    "3": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding"
+    },
+    "4": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "element"
+    },
+    "5": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "readOptions"
+    },
+    "6": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "__type"
+    },
+    "7": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "__type"
+    },
+    "8": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "errorSource"
+    },
+    "16": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.bindings"
+    },
+    "17": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.bindings"
+    },
+    "18": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.update"
+    },
+    "19": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.update"
+    },
+    "20": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "bindings"
+    },
+    "21": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.reflectDisabledState"
+    },
+    "22": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.reflectDisabledState"
+    },
+    "23": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "bindings"
+    },
+    "24": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.dispose"
+    },
+    "25": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBinding.ts",
+      "qualifiedName": "CommandBinding.dispose"
+    },
+    "42": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/CommandBindings.ts",
+      "qualifiedName": "CommandBindings"
+    },
+    "43": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions"
+    },
+    "44": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions.parameter"
+    },
+    "45": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions.parameterFromEvent"
+    },
+    "46": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "__type"
+    },
+    "47": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "__type"
+    },
+    "48": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "event"
+    },
+    "49": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions.preventDefault"
+    },
+    "50": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions.stopPropagation"
+    },
+    "51": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/commands/interfaces/ICommandBindingOptions.ts",
+      "qualifiedName": "ICommandBindingOptions.disabled"
+    },
+    "52": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/location/readLocationPath.ts",
+      "qualifiedName": "readLocationPath"
+    },
+    "53": {
+      "packageName": "@pixel-brewery/presenter-browser",
+      "packagePath": "src/location/readLocationPath.ts",
+      "qualifiedName": "readLocationPath"
+    }
+  },
+  "files": {
+    "entries": {
+      "1": "libs/presenter-browser/src/index.ts"
+    },
+    "reflections": {
+      "1": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "$schema": "https://json.schemastore.org/tsconfig",
+    "compilerOptions": {
+        "target": "ES2024",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "lib": ["ES2024"],
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        "noImplicitOverride": true,
+        "exactOptionalPropertyTypes": true,
+        "verbatimModuleSyntax": true,
+        "isolatedModules": true,
+        "forceConsistentCasingInFileNames": true,
+        "useDefineForClassFields": false,
+        "types": [],
+        "paths": {
+            "@pixel-brewery/presenter-core": ["./libs/presenter-core/src/index.ts"],
+            "@pixel-brewery/presenter-browser": ["./libs/presenter-browser/src/index.ts"],
+            "@pixel-brewery/presenter-signals": ["./libs/presenter-signals/src/index.ts"],
+            "@pixel-brewery/presenter-angular": ["./libs/presenter-angular/src/index.ts"],
+            "@pixel-brewery/presenter-react": ["./libs/presenter-react/src/index.ts"],
+            "@pixel-brewery/presenter-preact": ["./libs/presenter-preact/src/index.ts"],
+            "@pixel-brewery/presenter-vue": ["./libs/presenter-vue/src/index.ts"],
+            "@pixel-brewery/presenter-svelte": ["./libs/presenter-svelte/src/index.ts"]
+        }
+    }
+}

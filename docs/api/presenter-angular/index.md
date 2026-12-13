@@ -1,0 +1,86 @@
+# @pixel-brewery/presenter-angular
+
+## Classes
+
+- [CommandDirective](classes/CommandDirective.md)
+- [SignalSubject](classes/SignalSubject.md)
+- [View](classes/View.md)
+- [ViewItemActionRegistry](classes/ViewItemActionRegistry.md)
+- [ViewMentionRegistry](classes/ViewMentionRegistry.md)
+- [ViewPresenter](classes/ViewPresenter.md)
+
+## Interfaces
+
+- [IAngularSignalKind](interfaces/IAngularSignalKind.md)
+- [ICloseable](interfaces/ICloseable.md)
+- [IControllerHostRef](interfaces/IControllerHostRef.md)
+- [IHydratable](interfaces/IHydratable.md)
+- [ILockable](interfaces/ILockable.md)
+- [IMentionable](interfaces/IMentionable.md)
+- [IPageable](interfaces/IPageable.md)
+- [IPresenterController](interfaces/IPresenterController.md)
+- [IPresenterControllerHostRef](interfaces/IPresenterControllerHostRef.md)
+- [IReactiveController](interfaces/IReactiveController.md)
+- [IReactivity](interfaces/IReactivity.md)
+- [IRefreshable](interfaces/IRefreshable.md)
+- [ITrackable](interfaces/ITrackable.md)
+- [ITrackableSignal](interfaces/ITrackableSignal.md)
+- [ITrackableSignalRecord](interfaces/ITrackableSignalRecord.md)
+- [IView](interfaces/IView.md)
+- [IViewItemAction](interfaces/IViewItemAction.md)
+- [IViewItemActionable](interfaces/IViewItemActionable.md)
+- [IViewItemActionChoice](interfaces/IViewItemActionChoice.md)
+- [IViewItemActionSelection](interfaces/IViewItemActionSelection.md)
+- [IViewMentionOption](interfaces/IViewMentionOption.md)
+- [IViewMentionSource](interfaces/IViewMentionSource.md)
+- [IViewPresenter](interfaces/IViewPresenter.md)
+
+## Type Aliases
+
+- [AbortRef](type-aliases/AbortRef.md)
+- [AsyncAwaitCommand](type-aliases/AsyncAwaitCommand.md)
+- [AsyncCommand](type-aliases/AsyncCommand.md)
+- [Command](type-aliases/Command.md)
+- [CompositeCommand](type-aliases/CompositeCommand.md)
+- [DisposableRef](type-aliases/DisposableRef.md)
+- [HydrationOperation](type-aliases/HydrationOperation.md)
+- [InitializableRef](type-aliases/InitializableRef.md)
+- [LoadingRef](type-aliases/LoadingRef.md)
+- [LoadingRefSource](type-aliases/LoadingRefSource.md)
+- [LockRef](type-aliases/LockRef.md)
+- [PresenterBehaviorBase](type-aliases/PresenterBehaviorBase.md)
+- [PresenterBehaviorReturn](type-aliases/PresenterBehaviorReturn.md)
+- [PresenterControllerFactory](type-aliases/PresenterControllerFactory.md)
+- [SignalOperator](type-aliases/SignalOperator.md)
+- [TrackableSignalOptions](type-aliases/TrackableSignalOptions.md)
+
+## Variables
+
+- [angularReactivity](variables/angularReactivity.md)
+- [DEFAULT\_PAGE\_SIZE](variables/DEFAULT_PAGE_SIZE.md)
+- [Mentionable](variables/Mentionable.md)
+- [VIEW\_ITEM\_ACTIONS](variables/VIEW_ITEM_ACTIONS.md)
+- [VIEW\_PRESENTER](variables/VIEW_PRESENTER.md)
+- [ViewItemActionable](variables/ViewItemActionable.md)
+
+## Functions
+
+- [asyncAwaitCommand](functions/asyncAwaitCommand.md)
+- [asyncCommand](functions/asyncCommand.md)
+- [Closeable](functions/Closeable.md)
+- [command](functions/command.md)
+- [compositeCommand](functions/compositeCommand.md)
+- [disposeViewPresenter](functions/disposeViewPresenter.md)
+- [Hydratable](functions/Hydratable.md)
+- [Lockable](functions/Lockable.md)
+- [map](functions/map.md)
+- [onAsyncAwaitResult](functions/onAsyncAwaitResult.md)
+- [Pageable](functions/Pageable.md)
+- [pipe](functions/pipe.md)
+- [provideViewPresenter](functions/provideViewPresenter.md)
+- [Refreshable](functions/Refreshable.md)
+- [Trackable](functions/Trackable.md)
+- [trackableSignal](functions/trackableSignal.md)
+- [useController](functions/useController.md)
+- [usePresenterController](functions/usePresenterController.md)
+- [withUndoRedo](functions/withUndoRedo.md)

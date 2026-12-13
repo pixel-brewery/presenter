@@ -1,0 +1,38 @@
+{
+    "$schema": "https://json-schema.org/schema",
+    "version": 2,
+    "title": "Verify isolated packed packages",
+    "type": "object",
+    "properties": {
+        "packages": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Every publishable package with its permitted dependency boundary.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "name": { "type": "string", "pattern": "^@[a-z0-9-]+/[a-z0-9-]+$" },
+                    "directory": { "type": "string", "pattern": "^libs/[a-z0-9-]+$" },
+                    "sdkDependencies": { "type": "array", "items": { "type": "string" } },
+                    "externals": { "type": "array", "items": { "type": "string" } },
+                    "runtime": { "type": "boolean" }
+                },
+                "required": ["name", "directory", "sdkDependencies", "externals", "runtime"],
+                "additionalProperties": false
+            }
+        },
+        "archiveDirectory": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$",
+            "description": "Workspace-relative directory that retains the verified archives under their registry file names."
+        },
+        "consumerPackages": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": ["@types/node"],
+            "description": "Extra packages installed in the isolated consumer at their exact root pins."
+        }
+    },
+    "required": ["packages", "consumerPackages"],
+    "additionalProperties": false
+}

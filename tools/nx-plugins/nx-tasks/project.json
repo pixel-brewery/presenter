@@ -1,0 +1,237 @@
+{
+    "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+    "name": "nx-tasks",
+    "projectType": "library",
+    "sourceRoot": "tools/nx-plugins/nx-tasks/src",
+    "tags": ["tooling"],
+    "implicitDependencies": [
+        "presenter-core",
+        "presenter-browser",
+        "presenter-signals",
+        "presenter-angular",
+        "presenter-react",
+        "presenter-preact",
+        "presenter-vue",
+        "presenter-svelte"
+    ],
+    "targets": {
+        "docs": {
+            "executor": "@pixel-brewery/nx-tasks:api-docs",
+            "dependsOn": ["^build"],
+            "cache": false,
+            "outputs": ["{workspaceRoot}/docs/api"],
+            "options": {
+                "mode": "write",
+                "packages": [
+                    "presenter-core",
+                    "presenter-browser",
+                    "presenter-signals",
+                    "presenter-angular",
+                    "presenter-react",
+                    "presenter-preact",
+                    "presenter-vue",
+                    "presenter-svelte"
+                ]
+            }
+        },
+        "docs:check": {
+            "executor": "@pixel-brewery/nx-tasks:api-docs",
+            "dependsOn": ["^build"],
+            "cache": false,
+            "options": {
+                "mode": "check",
+                "packages": [
+                    "presenter-core",
+                    "presenter-browser",
+                    "presenter-signals",
+                    "presenter-angular",
+                    "presenter-react",
+                    "presenter-preact",
+                    "presenter-vue",
+                    "presenter-svelte"
+                ]
+            }
+        },
+        "source:check": {
+            "executor": "@pixel-brewery/nx-tasks:source-conventions",
+            "cache": false,
+            "options": {
+                "scopes": ["libs", "tools"]
+            }
+        },
+        "packages:check": {
+            "executor": "@pixel-brewery/nx-tasks:packed-packages",
+            "dependsOn": ["^build"],
+            "cache": false,
+            "options": {
+                "consumerPackages": ["@types/node", "@types/react"],
+                "packages": [
+                    {
+                        "name": "@pixel-brewery/presenter-core",
+                        "directory": "libs/presenter-core",
+                        "sdkDependencies": [],
+                        "externals": ["rxjs"],
+                        "runtime": true
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-browser",
+                        "directory": "libs/presenter-browser",
+                        "sdkDependencies": ["@pixel-brewery/presenter-core"],
+                        "externals": [],
+                        "runtime": false
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-signals",
+                        "directory": "libs/presenter-signals",
+                        "sdkDependencies": ["@pixel-brewery/presenter-core"],
+                        "externals": ["@preact/signals-core"],
+                        "runtime": true
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-angular",
+                        "directory": "libs/presenter-angular",
+                        "sdkDependencies": [
+                            "@pixel-brewery/presenter-browser",
+                            "@pixel-brewery/presenter-core"
+                        ],
+                        "externals": ["@angular/common", "@angular/core", "rxjs"],
+                        "runtime": false
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-react",
+                        "directory": "libs/presenter-react",
+                        "sdkDependencies": [
+                            "@pixel-brewery/presenter-browser",
+                            "@pixel-brewery/presenter-core",
+                            "@pixel-brewery/presenter-signals"
+                        ],
+                        "externals": ["@preact/signals-core", "react", "rxjs"],
+                        "runtime": false
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-preact",
+                        "directory": "libs/presenter-preact",
+                        "sdkDependencies": [
+                            "@pixel-brewery/presenter-browser",
+                            "@pixel-brewery/presenter-core",
+                            "@pixel-brewery/presenter-signals"
+                        ],
+                        "externals": ["@preact/signals", "preact", "rxjs"],
+                        "runtime": false
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-vue",
+                        "directory": "libs/presenter-vue",
+                        "sdkDependencies": [
+                            "@pixel-brewery/presenter-browser",
+                            "@pixel-brewery/presenter-core"
+                        ],
+                        "externals": ["rxjs", "vue"],
+                        "runtime": false
+                    },
+                    {
+                        "name": "@pixel-brewery/presenter-svelte",
+                        "directory": "libs/presenter-svelte",
+                        "sdkDependencies": [
+                            "@pixel-brewery/presenter-browser",
+                            "@pixel-brewery/presenter-core",
+                            "@pixel-brewery/presenter-signals"
+                        ],
+                        "externals": ["@preact/signals-core", "rxjs", "svelte"],
+                        "runtime": false
+                    }
+                ],
+                "archiveDirectory": "tmp/packages"
+            }
+        },
+        "agents:sync": {
+            "executor": "@pixel-brewery/nx-tasks:agents",
+            "cache": false,
+            "options": {
+                "mode": "write",
+                "product": "Presenter",
+                "skillPrefix": "presenter"
+            }
+        },
+        "agents:check": {
+            "executor": "@pixel-brewery/nx-tasks:agents",
+            "cache": false,
+            "options": {
+                "mode": "check",
+                "product": "Presenter",
+                "skillPrefix": "presenter",
+                "skillCommit": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+                "linkedDocuments": [
+                    "README.md",
+                    "AGENTS.md",
+                    "docs/README.md",
+                    "docs/plans/presenter.md"
+                ]
+            }
+        },
+        "agents:mcp-check": {
+            "executor": "@pixel-brewery/nx-tasks:mosaik-mcp",
+            "cache": false,
+            "options": {
+                "server": "mosaik",
+                "packageName": "@pixel-brewery/mosaik-mcp"
+            }
+        },
+        "architecture:check": {
+            "executor": "nx:run-commands",
+            "cache": false,
+            "options": {
+                "command": "python3 .agents/skills/architect/scripts/check_inheritance.py --root . --derived presenter-architect"
+            }
+        },
+        "format": {
+            "executor": "nx:run-commands",
+            "cache": false,
+            "options": {
+                "command": "yarn exec prettier --write ."
+            }
+        },
+        "format:check": {
+            "executor": "nx:run-commands",
+            "cache": false,
+            "options": {
+                "command": "yarn exec prettier --check ."
+            }
+        },
+        "theme:generate": {
+            "executor": "@pixel-brewery/nx-tasks:theme-artifact",
+            "cache": false,
+            "options": {
+                "mode": "write",
+                "accent": "#D9482B",
+                "output": "site/theme/presenterTheme.json"
+            },
+            "outputs": ["{workspaceRoot}/site/theme/presenterTheme.json"]
+        },
+        "theme:check": {
+            "executor": "@pixel-brewery/nx-tasks:theme-artifact",
+            "cache": false,
+            "options": {
+                "mode": "check",
+                "accent": "#D9482B",
+                "output": "site/theme/presenterTheme.json"
+            }
+        },
+        "release": {
+            "executor": "@pixel-brewery/nx-tasks:release",
+            "cache": false,
+            "options": {
+                "mode": "classify"
+            }
+        },
+        "ci-check": {
+            "executor": "nx:run-commands",
+            "dependsOn": ["typecheck"],
+            "cache": false,
+            "options": {
+                "command": "yarn exec vitest run --config=.github/scripts/vitest.config.mjs",
+                "cwd": "{workspaceRoot}"
+            }
+        }
+    }
+}

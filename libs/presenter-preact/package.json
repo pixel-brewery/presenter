@@ -1,0 +1,51 @@
+{
+    "name": "@pixel-brewery/presenter-preact",
+    "version": "0.1.0",
+    "type": "module",
+    "description": "Preact adapter for Pixel Brewery Presenter: presenter lifecycle hooks, signal subscriptions and DOM command binding on Preact Signals.",
+    "license": "MIT",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE",
+        "!**/*.tsbuildinfo"
+    ],
+    "dependencies": {
+        "@pixel-brewery/presenter-browser": "workspace:*",
+        "@pixel-brewery/presenter-core": "workspace:*",
+        "@pixel-brewery/presenter-signals": "workspace:*"
+    },
+    "peerDependencies": {
+        "@preact/signals": "^2.0.0",
+        "preact": "^10.25.0 || ^11.0.0",
+        "rxjs": "^7.8.0"
+    },
+    "nx": {
+        "name": "presenter-preact",
+        "tags": [
+            "runtime:browser"
+        ]
+    },
+    "scripts": {
+        "build": "tsc -b tsconfig.lib.json",
+        "typecheck": "tsc --noEmit -p tsconfig.spec.json",
+        "test": "vitest run --config vitest.config.ts"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://npm.pkg.github.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/pixel-brewery/presenter.git",
+        "directory": "libs/presenter-preact"
+    }
+}

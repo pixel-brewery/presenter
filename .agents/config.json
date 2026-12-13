@@ -1,0 +1,15 @@
+{
+    "codexSubagents": {
+        "ci-monitor-subagent": "CI helper for /monitor-ci. Fetches CI status, retrieves fix details, or updates self-healing fixes. Executes one MCP tool call and returns the result."
+    },
+    "roles": {
+        "architect": {
+            "skill": "presenter-architect",
+            "description": "Design and review Presenter contracts, adapter boundaries and implementation plans."
+        },
+        "designer": {
+            "skill": "presenter-designer",
+            "description": "Review Presenter interaction contracts with the shared Mosaik design contract."
+        }
+    }
+}

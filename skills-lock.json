@@ -1,0 +1,23 @@
+{
+  "skills": {
+    "architect": {
+      "commit": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+      "computedHash": "dad5d8c983341e0d8ce66a684fe0b0b8335df30cf0f5d90e289a7c263fe1dc0d",
+      "installMode": "copy",
+      "ref": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+      "skillPath": "skills/architect/SKILL.md",
+      "source": "pixel-brewery/skills",
+      "sourceType": "github"
+    },
+    "designer": {
+      "commit": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+      "computedHash": "e2ef839892370b4902fe7c32d9f2520ec07d335b39bfd71fb197b4e364ac3355",
+      "installMode": "copy",
+      "ref": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+      "skillPath": "skills/designer/SKILL.md",
+      "source": "pixel-brewery/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

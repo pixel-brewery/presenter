@@ -1,0 +1,48 @@
+{
+    "name": "@pixel-brewery/presenter-core",
+    "version": "0.1.0",
+    "type": "module",
+    "description": "Framework-neutral Model-View-Presenter runtime: presenters, commands, behaviors and trackable signals behind a reactivity port.",
+    "license": "MIT",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE",
+        "!**/*.tsbuildinfo",
+        "!**/testReactivity.*"
+    ],
+    "peerDependencies": {
+        "rxjs": "^7.8.0"
+    },
+    "devDependencies": {
+        "@preact/signals-core": "^1.15.0"
+    },
+    "nx": {
+        "name": "presenter-core",
+        "tags": [
+            "runtime:portable"
+        ]
+    },
+    "scripts": {
+        "build": "tsc -b tsconfig.lib.json",
+        "typecheck": "tsc --noEmit -p tsconfig.spec.json",
+        "test": "vitest run --config vitest.config.ts"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://npm.pkg.github.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/pixel-brewery/presenter.git",
+        "directory": "libs/presenter-core"
+    }
+}

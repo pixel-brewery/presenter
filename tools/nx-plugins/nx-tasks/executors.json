@@ -1,0 +1,39 @@
+{
+    "executors": {
+        "api-docs": {
+            "implementation": "./src/executors/api-docs/executor",
+            "schema": "./src/executors/api-docs/schema.json",
+            "description": "Generate or check the Presenter packages' TypeDoc reference."
+        },
+        "source-conventions": {
+            "implementation": "./src/executors/source-conventions/executor",
+            "schema": "./src/executors/source-conventions/schema.json",
+            "description": "Verify lowercase feature directories, declaration placement, TSDoc and Git index casing."
+        },
+        "packed-packages": {
+            "implementation": "./src/executors/packed-packages/executor",
+            "schema": "./src/executors/packed-packages/schema.json",
+            "description": "Validate isolated packed artifacts, published exports and consumer declarations."
+        },
+        "agents": {
+            "implementation": "./src/executors/agents/executor",
+            "schema": "./src/executors/agents/schema.json",
+            "description": "Generate or check agent client projections, immutable skill pins and bootstrap links."
+        },
+        "mosaik-mcp": {
+            "implementation": "./src/executors/mosaik-mcp/executor",
+            "schema": "./src/executors/mosaik-mcp/schema.json",
+            "description": "Verify the pinned local Mosaik MCP server over its stdio protocol."
+        },
+        "theme-artifact": {
+            "implementation": "./src/executors/theme-artifact/executor",
+            "schema": "./src/executors/theme-artifact/schema.json",
+            "description": "Generate or check the project website's Soho theme with the Presenter accent."
+        },
+        "release": {
+            "implementation": "./src/executors/release/executor",
+            "schema": "./src/executors/release/schema.json",
+            "description": "Owns source-bound release artifacts and protected metadata integration."
+        }
+    }
+}

@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": 1,
+  "linkBase": "docs/",
+  "packages": [
+    {
+      "name": "@pixel-brewery/presenter-angular",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-angular",
+          "markdown": "api/presenter-angular/index.md",
+          "reflection": "api/presenter-angular/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "angularReactivity",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/angularReactivity.md"
+            },
+            {
+              "name": "asyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/asyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "asyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/asyncCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Closeable.md"
+            },
+            {
+              "name": "command",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/command.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/Command.md"
+            },
+            {
+              "name": "CommandDirective",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/CommandDirective.md"
+            },
+            {
+              "name": "compositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/compositeCommand.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "IAngularSignalKind",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IAngularSignalKind.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/ICloseable.md"
+            },
+            {
+              "name": "IControllerHostRef",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IControllerHostRef.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IPageable.md"
+            },
+            {
+              "name": "IPresenterController",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IPresenterController.md"
+            },
+            {
+              "name": "IPresenterControllerHostRef",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IPresenterControllerHostRef.md"
+            },
+            {
+              "name": "IReactiveController",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IReactiveController.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-angular/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/map.md"
+            },
+            {
+              "name": "Mentionable",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/Mentionable.md"
+            },
+            {
+              "name": "onAsyncAwaitResult",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/onAsyncAwaitResult.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "PresenterControllerFactory",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/PresenterControllerFactory.md"
+            },
+            {
+              "name": "provideViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/provideViewPresenter.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Refreshable.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/SignalSubject.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/Trackable.md"
+            },
+            {
+              "name": "trackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/trackableSignal.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-angular/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "useController",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/useController.md"
+            },
+            {
+              "name": "usePresenterController",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/usePresenterController.md"
+            },
+            {
+              "name": "View",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/View.md"
+            },
+            {
+              "name": "VIEW_ITEM_ACTIONS",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/VIEW_ITEM_ACTIONS.md"
+            },
+            {
+              "name": "VIEW_PRESENTER",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/VIEW_PRESENTER.md"
+            },
+            {
+              "name": "ViewItemActionable",
+              "kind": "Variable",
+              "link": "api/presenter-angular/variables/ViewItemActionable.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-angular/classes/ViewPresenter.md"
+            },
+            {
+              "name": "withUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-angular/functions/withUndoRedo.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-browser",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-browser",
+          "markdown": "api/presenter-browser/index.md",
+          "reflection": "api/presenter-browser/reflection.json",
+          "exports": [
+            {
+              "name": "CommandBinding",
+              "kind": "Class",
+              "link": "api/presenter-browser/classes/CommandBinding.md"
+            },
+            {
+              "name": "CommandBindings",
+              "kind": "Type Alias",
+              "link": "api/presenter-browser/type-aliases/CommandBindings.md"
+            },
+            {
+              "name": "ICommandBindingOptions",
+              "kind": "Interface",
+              "link": "api/presenter-browser/interfaces/ICommandBindingOptions.md"
+            },
+            {
+              "name": "readLocationPath",
+              "kind": "Function",
+              "link": "api/presenter-browser/functions/readLocationPath.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-core",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-core",
+          "markdown": "api/presenter-core/index.md",
+          "reflection": "api/presenter-core/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Closeable.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/Command.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "createAsyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createAsyncAwaitCommand.md"
+            },
+            {
+              "name": "createAsyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createAsyncCommand.md"
+            },
+            {
+              "name": "createCommand",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createCommand.md"
+            },
+            {
+              "name": "createCompositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createCompositeCommand.md"
+            },
+            {
+              "name": "createTrackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createTrackableSignal.md"
+            },
+            {
+              "name": "createUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/createUndoRedo.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-core/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "defineMentionable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/defineMentionable.md"
+            },
+            {
+              "name": "defineViewItemActionable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/defineViewItemActionable.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ICloseable.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IPageable.md"
+            },
+            {
+              "name": "IReactiveTypes",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IReactiveTypes.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IReadonlySignal",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IReadonlySignal.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ISignalKind",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ISignalKind.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewItemActionRegistry.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewMentionRegistry.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "IWritableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-core/interfaces/IWritableSignal.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/map.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "ReadonlySignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/ReadonlySignal.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Refreshable.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-core/classes/SignalSubject.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-core/functions/Trackable.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-core/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-core/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-core/classes/ViewPresenter.md"
+            },
+            {
+              "name": "WritableSignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-core/type-aliases/WritableSignal.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-preact",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-preact",
+          "markdown": "api/presenter-preact/index.md",
+          "reflection": "api/presenter-preact/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "asyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/asyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "asyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/asyncCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Closeable.md"
+            },
+            {
+              "name": "command",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/command.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/Command.md"
+            },
+            {
+              "name": "CommandBindings",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/CommandBindings.md"
+            },
+            {
+              "name": "compositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/compositeCommand.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "createViewItemActionRegistry",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/createViewItemActionRegistry.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-preact/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "defineMentionable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/defineMentionable.md"
+            },
+            {
+              "name": "defineViewItemActionable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/defineViewItemActionable.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ICloseable.md"
+            },
+            {
+              "name": "ICommandBindingOptions",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ICommandBindingOptions.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IPageable.md"
+            },
+            {
+              "name": "IReactiveTypes",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IReactiveTypes.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IReadonlySignal",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IReadonlySignal.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ISignalKind",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ISignalKind.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewItemActionRegistry.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewMentionRegistry.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "IViewPresenterProviderProps",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IViewPresenterProviderProps.md"
+            },
+            {
+              "name": "IWritableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-preact/interfaces/IWritableSignal.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/map.md"
+            },
+            {
+              "name": "Mentionable",
+              "kind": "Variable",
+              "link": "api/presenter-preact/variables/Mentionable.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "ReadonlySignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/ReadonlySignal.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Refreshable.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-preact/classes/SignalSubject.md"
+            },
+            {
+              "name": "toPreactSignal",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/toPreactSignal.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/Trackable.md"
+            },
+            {
+              "name": "trackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/trackableSignal.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "useCommand",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/useCommand.md"
+            },
+            {
+              "name": "useSignalValue",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/useSignalValue.md"
+            },
+            {
+              "name": "useViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/useViewPresenter.md"
+            },
+            {
+              "name": "useViewPresenterContext",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/useViewPresenterContext.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-preact/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "viewMentionRegistry",
+              "kind": "Variable",
+              "link": "api/presenter-preact/variables/viewMentionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-preact/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-preact/classes/ViewPresenter.md"
+            },
+            {
+              "name": "ViewPresenterProvider",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/ViewPresenterProvider.md"
+            },
+            {
+              "name": "withUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-preact/functions/withUndoRedo.md"
+            },
+            {
+              "name": "WritableSignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-preact/type-aliases/WritableSignal.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-react",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-react",
+          "markdown": "api/presenter-react/index.md",
+          "reflection": "api/presenter-react/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "asyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/asyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "asyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/asyncCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Closeable.md"
+            },
+            {
+              "name": "command",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/command.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/Command.md"
+            },
+            {
+              "name": "CommandBindings",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/CommandBindings.md"
+            },
+            {
+              "name": "compositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/compositeCommand.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "createViewItemActionRegistry",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/createViewItemActionRegistry.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-react/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "defineMentionable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/defineMentionable.md"
+            },
+            {
+              "name": "defineViewItemActionable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/defineViewItemActionable.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ICloseable.md"
+            },
+            {
+              "name": "ICommandBindingOptions",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ICommandBindingOptions.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IPageable.md"
+            },
+            {
+              "name": "IReactiveTypes",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IReactiveTypes.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IReadonlySignal",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IReadonlySignal.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ISignalKind",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ISignalKind.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewItemActionRegistry.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewMentionRegistry.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "IViewPresenterProviderProps",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IViewPresenterProviderProps.md"
+            },
+            {
+              "name": "IWritableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-react/interfaces/IWritableSignal.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/map.md"
+            },
+            {
+              "name": "Mentionable",
+              "kind": "Variable",
+              "link": "api/presenter-react/variables/Mentionable.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "ReadonlySignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/ReadonlySignal.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Refreshable.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-react/classes/SignalSubject.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/Trackable.md"
+            },
+            {
+              "name": "trackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/trackableSignal.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "useCommand",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/useCommand.md"
+            },
+            {
+              "name": "useSignalValue",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/useSignalValue.md"
+            },
+            {
+              "name": "useViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/useViewPresenter.md"
+            },
+            {
+              "name": "useViewPresenterContext",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/useViewPresenterContext.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-react/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "viewMentionRegistry",
+              "kind": "Variable",
+              "link": "api/presenter-react/variables/viewMentionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-react/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-react/classes/ViewPresenter.md"
+            },
+            {
+              "name": "ViewPresenterProvider",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/ViewPresenterProvider.md"
+            },
+            {
+              "name": "withUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-react/functions/withUndoRedo.md"
+            },
+            {
+              "name": "WritableSignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-react/type-aliases/WritableSignal.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-signals",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-signals",
+          "markdown": "api/presenter-signals/index.md",
+          "reflection": "api/presenter-signals/reflection.json",
+          "exports": [
+            {
+              "name": "preactReactivity",
+              "kind": "Variable",
+              "link": "api/presenter-signals/variables/preactReactivity.md"
+            },
+            {
+              "name": "toPreactSignal",
+              "kind": "Function",
+              "link": "api/presenter-signals/functions/toPreactSignal.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-svelte",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-svelte",
+          "markdown": "api/presenter-svelte/index.md",
+          "reflection": "api/presenter-svelte/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "asyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/asyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "asyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/asyncCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Closeable.md"
+            },
+            {
+              "name": "command",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/command.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/Command.md"
+            },
+            {
+              "name": "commandAction",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/commandAction.md"
+            },
+            {
+              "name": "commandAttachment",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/commandAttachment.md"
+            },
+            {
+              "name": "CommandBindings",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/CommandBindings.md"
+            },
+            {
+              "name": "compositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/compositeCommand.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "createViewItemActionRegistry",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/createViewItemActionRegistry.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-svelte/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "defineViewItemActionable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/defineViewItemActionable.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "getViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/getViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ICloseable.md"
+            },
+            {
+              "name": "ICommandActionParameter",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ICommandActionParameter.md"
+            },
+            {
+              "name": "ICommandBindingOptions",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ICommandBindingOptions.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IPageable.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IReadonlySignal",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IReadonlySignal.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewItemActionRegistry.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewMentionRegistry.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "IWritableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-svelte/interfaces/IWritableSignal.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/map.md"
+            },
+            {
+              "name": "Mentionable",
+              "kind": "Variable",
+              "link": "api/presenter-svelte/variables/Mentionable.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "ReadonlySignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/ReadonlySignal.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Refreshable.md"
+            },
+            {
+              "name": "setViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/setViewPresenter.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-svelte/classes/SignalSubject.md"
+            },
+            {
+              "name": "svelteReactivity",
+              "kind": "Variable",
+              "link": "api/presenter-svelte/variables/svelteReactivity.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/Trackable.md"
+            },
+            {
+              "name": "trackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/trackableSignal.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "useViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/useViewPresenter.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-svelte/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "viewMentionRegistry",
+              "kind": "Variable",
+              "link": "api/presenter-svelte/variables/viewMentionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-svelte/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-svelte/classes/ViewPresenter.md"
+            },
+            {
+              "name": "withUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-svelte/functions/withUndoRedo.md"
+            },
+            {
+              "name": "WritableSignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-svelte/type-aliases/WritableSignal.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@pixel-brewery/presenter-vue",
+      "version": "0.1.0",
+      "entryPoints": [
+        {
+          "importPath": "@pixel-brewery/presenter-vue",
+          "markdown": "api/presenter-vue/index.md",
+          "reflection": "api/presenter-vue/reflection.json",
+          "exports": [
+            {
+              "name": "AbortRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/AbortRef.md"
+            },
+            {
+              "name": "asyncAwaitCommand",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/asyncAwaitCommand.md"
+            },
+            {
+              "name": "AsyncAwaitCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/AsyncAwaitCommand.md"
+            },
+            {
+              "name": "asyncCommand",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/asyncCommand.md"
+            },
+            {
+              "name": "AsyncCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/AsyncCommand.md"
+            },
+            {
+              "name": "Closeable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Closeable.md"
+            },
+            {
+              "name": "command",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/command.md"
+            },
+            {
+              "name": "Command",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/Command.md"
+            },
+            {
+              "name": "CommandBindings",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/CommandBindings.md"
+            },
+            {
+              "name": "CommandDirectiveOptions",
+              "kind": "Class",
+              "link": "api/presenter-vue/classes/CommandDirectiveOptions.md"
+            },
+            {
+              "name": "CommandDirectiveValue",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/CommandDirectiveValue.md"
+            },
+            {
+              "name": "commandOptions",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/commandOptions.md"
+            },
+            {
+              "name": "compositeCommand",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/compositeCommand.md"
+            },
+            {
+              "name": "CompositeCommand",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/CompositeCommand.md"
+            },
+            {
+              "name": "createViewItemActionRegistry",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/createViewItemActionRegistry.md"
+            },
+            {
+              "name": "DEFAULT_PAGE_SIZE",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/DEFAULT_PAGE_SIZE.md"
+            },
+            {
+              "name": "defineMentionable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/defineMentionable.md"
+            },
+            {
+              "name": "defineViewItemActionable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/defineViewItemActionable.md"
+            },
+            {
+              "name": "DisposableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/DisposableRef.md"
+            },
+            {
+              "name": "disposeViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/disposeViewPresenter.md"
+            },
+            {
+              "name": "Hydratable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Hydratable.md"
+            },
+            {
+              "name": "HydrationOperation",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/HydrationOperation.md"
+            },
+            {
+              "name": "ICloseable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ICloseable.md"
+            },
+            {
+              "name": "ICommandBindingOptions",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ICommandBindingOptions.md"
+            },
+            {
+              "name": "IHydratable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IHydratable.md"
+            },
+            {
+              "name": "ILockable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ILockable.md"
+            },
+            {
+              "name": "IMentionable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IMentionable.md"
+            },
+            {
+              "name": "InitializableRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/InitializableRef.md"
+            },
+            {
+              "name": "injectViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/injectViewPresenter.md"
+            },
+            {
+              "name": "IPageable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IPageable.md"
+            },
+            {
+              "name": "IReactivity",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IReactivity.md"
+            },
+            {
+              "name": "IReadonlySignal",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IReadonlySignal.md"
+            },
+            {
+              "name": "IRefreshable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IRefreshable.md"
+            },
+            {
+              "name": "ITrackable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ITrackable.md"
+            },
+            {
+              "name": "ITrackableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ITrackableSignal.md"
+            },
+            {
+              "name": "ITrackableSignalRecord",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/ITrackableSignalRecord.md"
+            },
+            {
+              "name": "IView",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IView.md"
+            },
+            {
+              "name": "IViewItemAction",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewItemAction.md"
+            },
+            {
+              "name": "IViewItemActionable",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewItemActionable.md"
+            },
+            {
+              "name": "IViewItemActionChoice",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewItemActionChoice.md"
+            },
+            {
+              "name": "IViewItemActionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewItemActionRegistry.md"
+            },
+            {
+              "name": "IViewItemActionSelection",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewItemActionSelection.md"
+            },
+            {
+              "name": "IViewMentionOption",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewMentionOption.md"
+            },
+            {
+              "name": "IViewMentionRegistry",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewMentionRegistry.md"
+            },
+            {
+              "name": "IViewMentionSource",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewMentionSource.md"
+            },
+            {
+              "name": "IViewPresenter",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IViewPresenter.md"
+            },
+            {
+              "name": "IWritableSignal",
+              "kind": "Interface",
+              "link": "api/presenter-vue/interfaces/IWritableSignal.md"
+            },
+            {
+              "name": "LoadingRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/LoadingRef.md"
+            },
+            {
+              "name": "LoadingRefSource",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/LoadingRefSource.md"
+            },
+            {
+              "name": "Lockable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Lockable.md"
+            },
+            {
+              "name": "LockRef",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/LockRef.md"
+            },
+            {
+              "name": "map",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/map.md"
+            },
+            {
+              "name": "Mentionable",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/Mentionable.md"
+            },
+            {
+              "name": "Pageable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Pageable.md"
+            },
+            {
+              "name": "pipe",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/pipe.md"
+            },
+            {
+              "name": "PresenterBehaviorBase",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/PresenterBehaviorBase.md"
+            },
+            {
+              "name": "PresenterBehaviorReturn",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/PresenterBehaviorReturn.md"
+            },
+            {
+              "name": "provideViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/provideViewPresenter.md"
+            },
+            {
+              "name": "ReadonlySignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/ReadonlySignal.md"
+            },
+            {
+              "name": "Refreshable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Refreshable.md"
+            },
+            {
+              "name": "SignalOperator",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/SignalOperator.md"
+            },
+            {
+              "name": "SignalSubject",
+              "kind": "Class",
+              "link": "api/presenter-vue/classes/SignalSubject.md"
+            },
+            {
+              "name": "Trackable",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/Trackable.md"
+            },
+            {
+              "name": "trackableSignal",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/trackableSignal.md"
+            },
+            {
+              "name": "TrackableSignalOptions",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/TrackableSignalOptions.md"
+            },
+            {
+              "name": "useViewPresenter",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/useViewPresenter.md"
+            },
+            {
+              "name": "vCommand",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/vCommand.md"
+            },
+            {
+              "name": "VIEW_PRESENTER",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/VIEW_PRESENTER.md"
+            },
+            {
+              "name": "ViewItemActionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-vue/classes/ViewItemActionRegistry.md"
+            },
+            {
+              "name": "viewMentionRegistry",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/viewMentionRegistry.md"
+            },
+            {
+              "name": "ViewMentionRegistry",
+              "kind": "Class",
+              "link": "api/presenter-vue/classes/ViewMentionRegistry.md"
+            },
+            {
+              "name": "ViewPresenter",
+              "kind": "Class",
+              "link": "api/presenter-vue/classes/ViewPresenter.md"
+            },
+            {
+              "name": "vueReactivity",
+              "kind": "Variable",
+              "link": "api/presenter-vue/variables/vueReactivity.md"
+            },
+            {
+              "name": "withUndoRedo",
+              "kind": "Function",
+              "link": "api/presenter-vue/functions/withUndoRedo.md"
+            },
+            {
+              "name": "WritableSignal",
+              "kind": "Type Alias",
+              "link": "api/presenter-vue/type-aliases/WritableSignal.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

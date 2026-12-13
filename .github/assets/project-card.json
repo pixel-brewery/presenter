@@ -1,0 +1,37 @@
+{
+    "schemaVersion": 1,
+    "language": "en",
+    "project": {
+        "name": "Presenter",
+        "slug": "presenter",
+        "website": "https://pixel-brewery.github.io/presenter/",
+        "repository": "https://github.com/pixel-brewery/presenter"
+    },
+    "description": "A framework-neutral Model-View-Presenter runtime with Angular, React, Preact, Vue and Svelte adapters.",
+    "image": {
+        "file": "project-card.webp",
+        "format": "webp",
+        "width": 960,
+        "height": 540,
+        "alt": "Presenter's vermilion view-and-presenter mark beside an ivory ceramic frame holding a vermilion model dot in front of a frosted glass card."
+    },
+    "icon": {
+        "file": "presenter-icon.png",
+        "format": "png",
+        "width": 512,
+        "height": 512,
+        "alt": "A vermilion rounded frame with a dot, in front of a solid vermilion rounded card, on a transparent background."
+    },
+    "artwork": {
+        "kind": "illustration",
+        "generator": "SVG and CSS sources rendered with headless Chrome",
+        "generatedOn": "2026-12-13",
+        "sources": [
+            "source/presenter-icon.svg",
+            "source/project-card.html",
+            "source/hero.html",
+            "source/scene.css"
+        ],
+        "prompt": "A 16:9 portfolio card with a warm white studio background, a black Presenter wordmark and a flat vermilion #D9482B mark of a framed view holding a model dot in front of a presenter card. On the right, an ivory ceramic frame holds a vermilion model dot in front of a frosted glass card. Use the Cursor and Remote cards for the series composition, materials and light."
+    }
+}

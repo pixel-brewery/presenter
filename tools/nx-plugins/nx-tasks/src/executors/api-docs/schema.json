@@ -1,0 +1,22 @@
+{
+    "$schema": "https://json-schema.org/schema",
+    "version": 2,
+    "title": "Presenter API documentation",
+    "type": "object",
+    "properties": {
+        "mode": {
+            "type": "string",
+            "enum": ["write", "check"],
+            "description": "Replace the generated reference or compare it with the checkout."
+        },
+        "packages": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+            "minItems": 1,
+            "uniqueItems": true,
+            "description": "Library directory names under libs/ whose public exports are documented."
+        }
+    },
+    "required": ["mode", "packages"],
+    "additionalProperties": false
+}

@@ -1,0 +1,31 @@
+{
+    "$schema": "https://json-schema.org/schema",
+    "version": 2,
+    "title": "Mosaik MCP check",
+    "type": "object",
+    "properties": {
+        "server": {
+            "type": "string",
+            "default": "mosaik",
+            "description": "Server name in the canonical .vscode/mcp.json registry."
+        },
+        "packageName": {
+            "type": "string",
+            "default": "@pixel-brewery/mosaik-mcp",
+            "description": "Package whose installed version must equal its exact root development pin."
+        },
+        "expectedTools": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Tools the server must list; defaults to the Studio and component catalog tools."
+        },
+        "timeoutMs": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 120000,
+            "description": "Maximum time in milliseconds for each protocol request."
+        }
+    },
+    "required": ["server", "packageName"],
+    "additionalProperties": false
+}

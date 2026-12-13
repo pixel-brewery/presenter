@@ -1,0 +1,45 @@
+{
+    "name": "@pixel-brewery/presenter-signals",
+    "version": "0.1.0",
+    "type": "module",
+    "description": "Preact Signals reactivity for the Pixel Brewery Presenter React, Preact and Svelte adapters.",
+    "license": "MIT",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE",
+        "!**/*.tsbuildinfo"
+    ],
+    "dependencies": {
+        "@pixel-brewery/presenter-core": "workspace:*",
+        "@preact/signals-core": "^1.15.0"
+    },
+    "nx": {
+        "name": "presenter-signals",
+        "tags": [
+            "runtime:portable"
+        ]
+    },
+    "scripts": {
+        "build": "tsc -b tsconfig.lib.json",
+        "typecheck": "tsc --noEmit -p tsconfig.spec.json",
+        "test": "vitest run --config vitest.config.ts"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://npm.pkg.github.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/pixel-brewery/presenter.git",
+        "directory": "libs/presenter-signals"
+    }
+}

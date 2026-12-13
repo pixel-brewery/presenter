@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" theme="soho" theme-mode="light">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Write presenters, commands and behaviors once. Presenter runs the same Model-View-Presenter runtime in Angular, React, Preact, Vue and Svelte."
+        />
+        <meta name="color-scheme" content="light" />
+        <meta property="og:title" content="Presenter · One presenter for every framework" />
+        <meta
+            property="og:description"
+            content="A framework-neutral Model-View-Presenter runtime with native signal adapters."
+        />
+        <meta
+            property="og:image"
+            content="https://pixel-brewery.github.io/presenter/assets/hero.webp"
+        />
+        <link rel="canonical" href="https://pixel-brewery.github.io/presenter/" />
+        <link rel="icon" type="image/png" href="../.github/assets/presenter-icon.png" />
+        <link rel="preload" href="./assets/hero.webp" as="image" />
+        <link rel="stylesheet" href="./styles.css" />
+        <script type="module" src="./main.js"></script>
+        <title>Presenter · One presenter for every framework</title>
+    </head>
+    <body>
+        <mosaik-anchor
+            class="skip-link"
+            label="Skip to content"
+            data-href="#main"
+            underline="always"
+        ></mosaik-anchor>
+        <div class="page">
+            <header class="site-header">
+                <div class="brand">
+                    <mosaik-image
+                        id="brand-icon"
+                        width="40px"
+                        height="40px"
+                        fit="contain"
+                        alt=""
+                    ></mosaik-image>
+                    <span>Presenter</span>
+                </div>
+                <mosaik-anchor
+                    label="View on GitHub"
+                    data-href="https://github.com/pixel-brewery/presenter"
+                    underline="always"
+                ></mosaik-anchor>
+            </header>
+            <main id="main" tabindex="-1">
+                <section class="hero" aria-labelledby="title">
+                    <div class="hero-copy">
+                        <h1 id="title">One presenter for every framework.</h1>
+                        <p class="lead">
+                            Presenter keeps state, lifecycle and commands out of your components.
+                            Write a presenter once and render it with Angular, React, Preact, Vue or
+                            Svelte, each tracking it with its own signals.
+                        </p>
+                        <div class="actions">
+                            <mosaik-button
+                                label="Read the integration guide"
+                                variant="primary"
+                                appearance="solid"
+                                data-href="https://github.com/pixel-brewery/presenter/blob/main/docs/guides/integrate-presenter.md"
+                            ></mosaik-button>
+                            <mosaik-button
+                                label="Explore the packages"
+                                variant="neutral"
+                                appearance="outline"
+                                data-href="#packages"
+                            ></mosaik-button>
+                        </div>
+                    </div>
+                    <mosaik-image
+                        class="hero-art"
+                        id="hero-art"
+                        ratio="13/5"
+                        width="100%"
+                        fit="cover"
+                        alt="An ivory ceramic frame holding a vermilion model dot in front of a frosted glass card, beside the Presenter wordmark."
+                    ></mosaik-image>
+                </section>
+                <section class="section" aria-labelledby="capabilities">
+                    <h2 id="capabilities">Views render, presenters decide</h2>
+                    <div class="features">
+                        <article>
+                            <h3>Commands with gates</h3>
+                            <p>
+                                Bind user actions to commands whose reactive gate disables the
+                                control while an action is not possible. Asynchronous commands track
+                                execution, results and errors.
+                            </p>
+                        </article>
+                        <article>
+                            <h3>Composable behaviors</h3>
+                            <p>
+                                Add closing, refreshing, paging, locking, hydration and undo/redo to
+                                a presenter as behaviors. Loading is counted and every subscription
+                                is released on disposal.
+                            </p>
+                        </article>
+                        <article>
+                            <h3>Native reactivity</h3>
+                            <p>
+                                The core programs against a reactivity port. Angular and Vue use
+                                their own signals; React, Preact and Svelte share Preact Signals
+                                bridged to their render cycle.
+                            </p>
+                        </article>
+                    </div>
+                </section>
+                <section class="section split" id="packages" aria-labelledby="integrate">
+                    <div>
+                        <h2 id="integrate">Import one adapter</h2>
+                        <p>
+                            The core stays free of frameworks and browser globals. Each adapter
+                            binds its reactivity, lifecycle and command binding, and re-exports the
+                            portable contracts. Angular keeps the ngpel-mvp API.
+                        </p>
+                        <mosaik-anchor
+                            label="Browse the package contracts"
+                            data-href="https://github.com/pixel-brewery/presenter/blob/main/README.md#packages"
+                            underline="always"
+                        ></mosaik-anchor>
+                    </div>
+                    <mosaik-card fit="width" appearance="soft" variant="neutral">
+                        <pre
+                            slot="content"
+                            tabindex="0"
+                            aria-label="Presenter package layers"
+                        ><code>presenter-core → presenter-browser
+presenter-core → presenter-signals
+
+presenter-angular   presenter-vue
+presenter-react     presenter-preact
+presenter-svelte</code></pre>
+                    </mosaik-card>
+                </section>
+                <section class="section split" aria-labelledby="setup">
+                    <div>
+                        <h2 id="setup">Bind a command in any view</h2>
+                        <p>
+                            The same presenter command drives an Angular directive, a React or
+                            Preact ref, a Vue directive or a Svelte attachment. A click command that
+                            cannot execute disables its host.
+                        </p>
+                        <mosaik-anchor
+                            label="Read the testing guide"
+                            data-href="https://github.com/pixel-brewery/presenter/blob/main/docs/development/testing.md"
+                            underline="always"
+                        ></mosaik-anchor>
+                    </div>
+                    <mosaik-card fit="width" appearance="soft" variant="neutral">
+                        <pre
+                            slot="content"
+                            tabindex="0"
+                            aria-label="Command binding in each framework"
+                        ><code>&lt;button [presenterCommand]="{ click: save }"&gt;           Angular
+&lt;button ref={useCommand({ click: save })}&gt;              React · Preact
+&lt;button v-command="{ click: save }"&gt;                    Vue
+&lt;button {@attach commandAttachment({ click: save })}&gt;   Svelte</code></pre>
+                    </mosaik-card>
+                </section>
+            </main>
+            <footer class="site-footer">
+                <mosaik-anchor
+                    label="Pixel Brewery"
+                    data-href="https://github.com/pixel-brewery"
+                    underline="always"
+                ></mosaik-anchor>
+                <mosaik-anchor
+                    label="Presenter on GitHub"
+                    data-href="https://github.com/pixel-brewery/presenter"
+                    underline="always"
+                ></mosaik-anchor>
+            </footer>
+        </div>
+    </body>
+</html>

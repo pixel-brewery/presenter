@@ -1,0 +1,86 @@
+html,
+body {
+    margin: 0;
+}
+.stage {
+    position: relative;
+    overflow: hidden;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: radial-gradient(120% 90% at 70% 35%, #fbf6f0 0%, #f4ece3 55%, #eadfd3 100%);
+}
+.brand {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.brand img {
+    display: block;
+}
+.word {
+    font-weight: 700;
+    color: #0b0b0b;
+    letter-spacing: -0.035em;
+    line-height: 1;
+}
+.scene {
+    position: absolute;
+    perspective: 1600px;
+}
+.group {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transform: rotateY(-24deg) rotateX(7deg);
+}
+.glass {
+    position: absolute;
+    border-radius: 64px;
+    background: linear-gradient(
+        150deg,
+        rgba(255, 255, 255, 0.78),
+        rgba(244, 240, 236, 0.46) 55%,
+        rgba(232, 226, 220, 0.62)
+    );
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    box-shadow:
+        inset 0 0 0 10px rgba(255, 255, 255, 0.28),
+        inset 14px 18px 30px rgba(255, 255, 255, 0.7),
+        inset -18px -22px 40px rgba(170, 150, 135, 0.22),
+        40px 60px 80px rgba(120, 90, 70, 0.18),
+        10px 16px 26px rgba(120, 90, 70, 0.12);
+    backdrop-filter: blur(10px);
+}
+.ceramic {
+    position: absolute;
+    border-radius: 76px;
+    background: linear-gradient(150deg, #fffdf9 0%, #f6efe4 45%, #e7dccd 100%);
+    box-shadow:
+        inset 6px 8px 14px rgba(255, 255, 255, 0.95),
+        inset -12px -16px 26px rgba(160, 135, 110, 0.3),
+        50px 70px 90px rgba(110, 80, 55, 0.22),
+        14px 22px 34px rgba(110, 80, 55, 0.16);
+}
+.screen {
+    position: absolute;
+    border-radius: 44px;
+    background: linear-gradient(160deg, #efe6db 0%, #f7f1ea 60%, #fbf7f2 100%);
+    box-shadow:
+        inset 10px 14px 22px rgba(150, 125, 100, 0.3),
+        inset -6px -8px 14px rgba(255, 255, 255, 0.9);
+}
+.dot {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f2775a 0%, #d9482b 45%, #a83218 100%);
+    box-shadow:
+        8px 12px 20px rgba(140, 45, 20, 0.35),
+        inset -4px -6px 10px rgba(90, 20, 5, 0.25),
+        inset 4px 5px 8px rgba(255, 190, 170, 0.5);
+}
+.shadow {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(110, 80, 55, 0.22), rgba(110, 80, 55, 0));
+    filter: blur(6px);
+}

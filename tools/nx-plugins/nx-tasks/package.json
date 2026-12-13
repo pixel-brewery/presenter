@@ -1,0 +1,22 @@
+{
+    "name": "@pixel-brewery/nx-tasks",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Nx executors for Presenter repository automation.",
+    "license": "MIT",
+    "executors": "./executors.json",
+    "scripts": {
+        "typecheck": "tsc -p tsconfig.json",
+        "test": "vitest run --config vitest.config.ts"
+    },
+    "devDependencies": {
+        "@nx/devkit": "24.0.6",
+        "@types/node": "26.6.6",
+        "nx": "24.0.6",
+        "typedoc": "0.28.20",
+        "typedoc-plugin-markdown": "4.14.1",
+        "typescript": "6.0.3",
+        "vitest": "5.1.1"
+    }
+}

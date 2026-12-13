@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0",
+  "id": 0,
+  "name": "@pixel-brewery/presenter-signals",
+  "variant": "project",
+  "kind": 1,
+  "flags": {},
+  "children": [
+    {
+      "id": 1,
+      "name": "preactReactivity",
+      "variant": "declaration",
+      "kind": 32,
+      "flags": {
+        "isPublic": true,
+        "isConst": true
+      },
+      "comment": {
+        "summary": [
+          {
+            "kind": "code",
+            "text": "`IReactivity`"
+          },
+          {
+            "kind": "text",
+            "text": " backed by Preact Signals ("
+          },
+          {
+            "kind": "code",
+            "text": "`@preact/signals-core`"
+          },
+          {
+            "kind": "text",
+            "text": ")."
+          }
+        ],
+        "blockTags": [
+          {
+            "tag": "@remarks",
+            "content": [
+              {
+                "kind": "text",
+                "text": "Every signal is a function that reads "
+              },
+              {
+                "kind": "code",
+                "text": "`.value`"
+              },
+              {
+                "kind": "text",
+                "text": " of an underlying Preact signal, so reads inside a\nPreact "
+              },
+              {
+                "kind": "code",
+                "text": "`effect`"
+              },
+              {
+                "kind": "text",
+                "text": ", "
+              },
+              {
+                "kind": "code",
+                "text": "`computed`"
+              },
+              {
+                "kind": "text",
+                "text": " or a component rendered with "
+              },
+              {
+                "kind": "code",
+                "text": "`@preact/signals`"
+              },
+              {
+                "kind": "text",
+                "text": " are tracked. React,\nPreact and Svelte adapters share this reactivity and bridge it to their render cycle. Writes use\n"
+              },
+              {
+                "kind": "code",
+                "text": "`Object.is`"
+              },
+              {
+                "kind": "text",
+                "text": " equality and computed signals evaluate lazily."
+              }
+            ]
+          }
+        ]
+      },
+      "type": {
+        "type": "reference",
+        "target": {
+          "packageName": "@pixel-brewery/presenter-core",
+          "packagePath": "src/reactivity/interfaces/IReactivity.ts",
+          "qualifiedName": "IReactivity"
+        },
+        "name": "IReactivity",
+        "package": "@pixel-brewery/presenter-core"
+      },
+      "defaultValue": "..."
+    },
+    {
+      "id": 2,
+      "name": "toPreactSignal",
+      "variant": "declaration",
+      "kind": 64,
+      "flags": {
+        "isPublic": true
+      },
+      "signatures": [
+        {
+          "id": 3,
+          "name": "toPreactSignal",
+          "variant": "signature",
+          "kind": 4096,
+          "flags": {
+            "isPublic": true
+          },
+          "comment": {
+            "summary": [
+              {
+                "kind": "text",
+                "text": "Returns the Preact signal behind a signal created by "
+              },
+              {
+                "kind": "code",
+                "text": "`preactReactivity`"
+              },
+              {
+                "kind": "text",
+                "text": "."
+              }
+            ],
+            "blockTags": [
+              {
+                "tag": "@remarks",
+                "content": [
+                  {
+                    "kind": "text",
+                    "text": "Use it to pass presenter state to APIs that expect a Preact signal, for example the "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`@preact/signals`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": "\nJSX text binding or "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`effect`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": " subscriptions in an adapter."
+                  }
+                ]
+              },
+              {
+                "tag": "@returns",
+                "content": [
+                  {
+                    "kind": "text",
+                    "text": "The underlying Preact signal."
+                  }
+                ]
+              },
+              {
+                "tag": "@throws",
+                "content": [
+                  {
+                    "kind": "text",
+                    "text": "Error when the signal was not created by "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`preactReactivity`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          },
+          "typeParameters": [
+            {
+              "id": 4,
+              "name": "T",
+              "variant": "typeParam",
+              "kind": 131072,
+              "flags": {},
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "The value type."
+                  }
+                ]
+              }
+            }
+          ],
+          "parameters": [
+            {
+              "id": 5,
+              "name": "signal",
+              "variant": "param",
+              "kind": 32768,
+              "flags": {},
+              "comment": {
+                "summary": [
+                  {
+                    "kind": "text",
+                    "text": "A signal created by "
+                  },
+                  {
+                    "kind": "code",
+                    "text": "`preactReactivity`"
+                  },
+                  {
+                    "kind": "text",
+                    "text": "."
+                  }
+                ]
+              },
+              "type": {
+                "type": "reference",
+                "target": {
+                  "packageName": "@pixel-brewery/presenter-core",
+                  "packagePath": "src/reactivity/interfaces/IReadonlySignal.ts",
+                  "qualifiedName": "IReadonlySignal"
+                },
+                "typeArguments": [
+                  {
+                    "type": "reference",
+                    "target": 4,
+                    "name": "T",
+                    "package": "@pixel-brewery/presenter-signals",
+                    "refersToTypeParameter": true
+                  }
+                ],
+                "name": "IReadonlySignal",
+                "package": "@pixel-brewery/presenter-core"
+              }
+            }
+          ],
+          "type": {
+            "type": "reference",
+            "target": {
+              "packageName": "@preact/signals-core",
+              "packagePath": "dist/signals-core.d.ts",
+              "qualifiedName": "ReadonlySignal"
+            },
+            "typeArguments": [
+              {
+                "type": "reference",
+                "target": 4,
+                "name": "T",
+                "package": "@pixel-brewery/presenter-signals",
+                "refersToTypeParameter": true
+              }
+            ],
+            "name": "ReadonlySignal",
+            "package": "@preact/signals-core"
+          }
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "title": "Variables",
+      "children": [
+        1
+      ]
+    },
+    {
+      "title": "Functions",
+      "children": [
+        2
+      ]
+    }
+  ],
+  "packageName": "@pixel-brewery/presenter-signals",
+  "symbolIdMap": {
+    "0": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/index.ts",
+      "qualifiedName": ""
+    },
+    "1": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/reactivity/preactReactivity.ts",
+      "qualifiedName": "preactReactivity"
+    },
+    "2": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/reactivity/toPreactSignal.ts",
+      "qualifiedName": "toPreactSignal"
+    },
+    "3": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/reactivity/toPreactSignal.ts",
+      "qualifiedName": "toPreactSignal"
+    },
+    "4": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/reactivity/toPreactSignal.ts",
+      "qualifiedName": "T"
+    },
+    "5": {
+      "packageName": "@pixel-brewery/presenter-signals",
+      "packagePath": "src/reactivity/toPreactSignal.ts",
+      "qualifiedName": "signal"
+    }
+  },
+  "files": {
+    "entries": {
+      "1": "libs/presenter-signals/src/index.ts"
+    },
+    "reflections": {
+      "1": 0
+    }
+  }
+}

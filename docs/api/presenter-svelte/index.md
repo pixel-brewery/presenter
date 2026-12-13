@@ -1,0 +1,88 @@
+# @pixel-brewery/presenter-svelte
+
+## Classes
+
+- [SignalSubject](classes/SignalSubject.md)
+- [ViewItemActionRegistry](classes/ViewItemActionRegistry.md)
+- [ViewMentionRegistry](classes/ViewMentionRegistry.md)
+- [ViewPresenter](classes/ViewPresenter.md)
+
+## Interfaces
+
+- [ICloseable](interfaces/ICloseable.md)
+- [ICommandActionParameter](interfaces/ICommandActionParameter.md)
+- [ICommandBindingOptions](interfaces/ICommandBindingOptions.md)
+- [IHydratable](interfaces/IHydratable.md)
+- [ILockable](interfaces/ILockable.md)
+- [IMentionable](interfaces/IMentionable.md)
+- [IPageable](interfaces/IPageable.md)
+- [IReactivity](interfaces/IReactivity.md)
+- [IReadonlySignal](interfaces/IReadonlySignal.md)
+- [IRefreshable](interfaces/IRefreshable.md)
+- [ITrackable](interfaces/ITrackable.md)
+- [ITrackableSignal](interfaces/ITrackableSignal.md)
+- [ITrackableSignalRecord](interfaces/ITrackableSignalRecord.md)
+- [IView](interfaces/IView.md)
+- [IViewItemAction](interfaces/IViewItemAction.md)
+- [IViewItemActionable](interfaces/IViewItemActionable.md)
+- [IViewItemActionChoice](interfaces/IViewItemActionChoice.md)
+- [IViewItemActionRegistry](interfaces/IViewItemActionRegistry.md)
+- [IViewItemActionSelection](interfaces/IViewItemActionSelection.md)
+- [IViewMentionOption](interfaces/IViewMentionOption.md)
+- [IViewMentionRegistry](interfaces/IViewMentionRegistry.md)
+- [IViewMentionSource](interfaces/IViewMentionSource.md)
+- [IViewPresenter](interfaces/IViewPresenter.md)
+- [IWritableSignal](interfaces/IWritableSignal.md)
+
+## Type Aliases
+
+- [AbortRef](type-aliases/AbortRef.md)
+- [AsyncAwaitCommand](type-aliases/AsyncAwaitCommand.md)
+- [AsyncCommand](type-aliases/AsyncCommand.md)
+- [Command](type-aliases/Command.md)
+- [CommandBindings](type-aliases/CommandBindings.md)
+- [CompositeCommand](type-aliases/CompositeCommand.md)
+- [DisposableRef](type-aliases/DisposableRef.md)
+- [HydrationOperation](type-aliases/HydrationOperation.md)
+- [InitializableRef](type-aliases/InitializableRef.md)
+- [LoadingRef](type-aliases/LoadingRef.md)
+- [LoadingRefSource](type-aliases/LoadingRefSource.md)
+- [LockRef](type-aliases/LockRef.md)
+- [PresenterBehaviorBase](type-aliases/PresenterBehaviorBase.md)
+- [PresenterBehaviorReturn](type-aliases/PresenterBehaviorReturn.md)
+- [ReadonlySignal](type-aliases/ReadonlySignal.md)
+- [SignalOperator](type-aliases/SignalOperator.md)
+- [TrackableSignalOptions](type-aliases/TrackableSignalOptions.md)
+- [WritableSignal](type-aliases/WritableSignal.md)
+
+## Variables
+
+- [DEFAULT\_PAGE\_SIZE](variables/DEFAULT_PAGE_SIZE.md)
+- [Mentionable](variables/Mentionable.md)
+- [svelteReactivity](variables/svelteReactivity.md)
+- [viewMentionRegistry](variables/viewMentionRegistry.md)
+
+## Functions
+
+- [asyncAwaitCommand](functions/asyncAwaitCommand.md)
+- [asyncCommand](functions/asyncCommand.md)
+- [Closeable](functions/Closeable.md)
+- [command](functions/command.md)
+- [commandAction](functions/commandAction.md)
+- [commandAttachment](functions/commandAttachment.md)
+- [compositeCommand](functions/compositeCommand.md)
+- [createViewItemActionRegistry](functions/createViewItemActionRegistry.md)
+- [defineViewItemActionable](functions/defineViewItemActionable.md)
+- [disposeViewPresenter](functions/disposeViewPresenter.md)
+- [getViewPresenter](functions/getViewPresenter.md)
+- [Hydratable](functions/Hydratable.md)
+- [Lockable](functions/Lockable.md)
+- [map](functions/map.md)
+- [Pageable](functions/Pageable.md)
+- [pipe](functions/pipe.md)
+- [Refreshable](functions/Refreshable.md)
+- [setViewPresenter](functions/setViewPresenter.md)
+- [Trackable](functions/Trackable.md)
+- [trackableSignal](functions/trackableSignal.md)
+- [useViewPresenter](functions/useViewPresenter.md)
+- [withUndoRedo](functions/withUndoRedo.md)
