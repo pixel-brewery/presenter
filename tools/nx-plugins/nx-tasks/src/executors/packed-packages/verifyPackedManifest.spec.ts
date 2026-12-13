@@ -55,6 +55,24 @@ describe('verifyPackedManifest', () => {
         expect(entries).toHaveLength(2);
     });
 
+    it('accepts the release changelog that npm always packs', () => {
+        // Arrange
+        const withChangelog = [...files, 'package/CHANGELOG.md'];
+        // Act
+        const entries = verifyPackedManifest(definition, manifest, withChangelog, pins);
+        // Assert
+        expect(entries).toHaveLength(2);
+    });
+
+    it('rejects packed sources outside the published boundary', () => {
+        // Arrange
+        const withSource = [...files, 'package/src/index.ts'];
+        // Act
+        const verify = () => verifyPackedManifest(definition, manifest, withSource, pins);
+        // Assert
+        expect(verify).toThrow('Unexpected published source: src/index.ts');
+    });
+
     it.each([
         ['missing LICENSE', files.filter((file) => !file.endsWith('/LICENSE'))],
         ['missing declaration target', files.filter((file) => !file.endsWith('.d.ts'))],
