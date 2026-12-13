@@ -61,7 +61,8 @@ export function verifyPackedManifest(
             ) && !local.endsWith('.tsbuildinfo'),
             `${definition.name}: Unexpected published local state: ${local}`,
         );
-        const allowed = ['package.json', 'LICENSE', 'README.md', 'dist'];
+        // npm always packs a root CHANGELOG.md; the release writes one into every package.
+        const allowed = ['package.json', 'LICENSE', 'README.md', 'CHANGELOG.md', 'dist'];
         assert(
             allowed.some((prefix) => local === prefix || local.startsWith(prefix + '/')),
             `${definition.name}: Unexpected published source: ${local}`,
