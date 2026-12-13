@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/project-card.webp" alt="Presenter's vermilion view-and-presenter mark beside an ivory ceramic frame holding a vermilion model dot in front of a frosted glass card" width="960" />
+  <img src=".github/assets/project-card.webp" alt="Presenter's vermilion mark of a view frame, a presenter diamond and a model dot on a diagonal, beside an ivory ceramic frame, a vermilion presenter diamond and a frosted glass model sphere in the same order" width="960" />
 </p>
 
 # Presenter
