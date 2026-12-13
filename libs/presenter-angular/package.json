@@ -19,8 +19,8 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "workspace:*",
-        "@pixel-brewery/presenter-core": "workspace:*"
+        "@pixel-brewery/presenter-browser": "0.1.0",
+        "@pixel-brewery/presenter-core": "0.1.0"
     },
     "peerDependencies": {
         "@angular/common": "^22.0.0",

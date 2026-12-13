@@ -19,7 +19,7 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-core": "workspace:*"
+        "@pixel-brewery/presenter-core": "0.1.0"
     },
     "nx": {
         "name": "presenter-browser",

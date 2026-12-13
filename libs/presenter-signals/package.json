@@ -19,7 +19,7 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-core": "workspace:*",
+        "@pixel-brewery/presenter-core": "0.1.0",
         "@preact/signals-core": "^1.15.0"
     },
     "nx": {
