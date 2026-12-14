@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-angular",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "type": "module",
     "description": "Angular adapter for Pixel Brewery Presenter: Angular-signal presenters, View base class, command directive and controllers.",
     "license": "MIT",
@@ -19,8 +19,8 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "0.1.1",
-        "@pixel-brewery/presenter-core": "0.1.1"
+        "@pixel-brewery/presenter-browser": "0.1.2",
+        "@pixel-brewery/presenter-core": "0.1.2"
     },
     "peerDependencies": {
         "@angular/common": "^22.0.0",
