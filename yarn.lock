@@ -2059,25 +2059,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pixel-brewery/mosaik-icons@npm:0.1.252":
-  version: 0.1.252
-  resolution: "@pixel-brewery/mosaik-icons@npm:0.1.252::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-icons%2F0.1.252%2Faebe153f88a75f64ebb809dc4c8f35cd73493300"
+"@pixel-brewery/mosaik-icons@npm:0.1.254":
+  version: 0.1.254
+  resolution: "@pixel-brewery/mosaik-icons@npm:0.1.254::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-icons%2F0.1.254%2Fe31cbfc5ac46d2e7a025f29a85b6feea97989eef"
   dependencies:
     tslib: "npm:^2.9.1"
-  checksum: 10c0/1cca77753f327093f36d9a2316e6aae3caa6b7e66fde06629446cc4de0252dc7b11f2590e519891d140605e4b4ad8d1df0fbe6260cb065793d01afc0210cef45
+  checksum: 10c0/2280b5eecfad77075d734bb6cff5f9c3bf3c0905a9de05fe40cb90bfa42bbbfd3f1ed893e1b6bf4a9b89ed7bbd3cf5ab03f6ee48b7bd4e6c0fbbd770ae5629ad
   languageName: node
   linkType: hard
 
-"@pixel-brewery/mosaik-mcp@npm:0.1.252":
-  version: 0.1.252
-  resolution: "@pixel-brewery/mosaik-mcp@npm:0.1.252::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-mcp%2F0.1.252%2Fd4096811776528883561453c1760d618fd273139"
+"@pixel-brewery/mosaik-mcp@npm:0.1.254":
+  version: 0.1.254
+  resolution: "@pixel-brewery/mosaik-mcp@npm:0.1.254::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-mcp%2F0.1.254%2F2c3874310b650c710b02ca83998ff81f917f8d84"
   dependencies:
     "@modelcontextprotocol/sdk": "npm:^1.32.2"
     chroma-js: "npm:^3.3.0"
     zod: "npm:^4.6.7"
   bin:
     mosaik-mcp: dist/main.js
-  checksum: 10c0/e1c58c5946d7e7d7293726fc74d79b6fb25271962cb70e4261d2da393c5cc26730141dcd20c87067bf7aaa3c9e25ad5a672980084165e07cfdaad5251a4a1ffc
+  checksum: 10c0/f323928cc1757c9f7572b5599438d192ec22fdf381560866a6d9a4628f749ea90f1568411ffe2133092fb3e163e62bb03edbc1e64d40242147b54ee2482028a0
   languageName: node
   linkType: hard
 
@@ -2222,8 +2222,8 @@ __metadata:
     "@nx/devkit": "npm:24.1.1"
     "@nx/js": "npm:24.1.1"
     "@pixel-brewery/mosaik-elements-foundation": "npm:0.1.213"
-    "@pixel-brewery/mosaik-icons": "npm:0.1.252"
-    "@pixel-brewery/mosaik-mcp": "npm:0.1.252"
+    "@pixel-brewery/mosaik-icons": "npm:0.1.254"
+    "@pixel-brewery/mosaik-mcp": "npm:0.1.254"
     "@pixel-brewery/mosaik-themes": "npm:0.1.213"
     "@preact/signals": "npm:2.12.0"
     "@preact/signals-core": "npm:1.15.0"
