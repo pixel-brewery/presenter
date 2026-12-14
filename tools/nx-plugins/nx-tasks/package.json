@@ -12,7 +12,7 @@
     },
     "devDependencies": {
         "@nx/devkit": "24.1.1",
-        "@types/node": "26.6.6",
+        "@types/node": "26.6.12",
         "nx": "24.1.1",
         "typedoc": "0.28.20",
         "typedoc-plugin-markdown": "4.14.1",
