@@ -160,7 +160,7 @@
                 "mode": "check",
                 "product": "Presenter",
                 "skillPrefix": "presenter",
-                "skillCommit": "dce2121d444cd22b0a31f001ecb083518c4a0b60",
+                "skillCommit": "d739e8b7f118ed376bef032d2481d60c0a3c8c4b",
                 "linkedDocuments": [
                     "README.md",
                     "AGENTS.md",
