@@ -2232,7 +2232,7 @@ __metadata:
     react-dom: "npm:19.3.1"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.2"
-    svelte: "npm:5.60.2"
+    svelte: "npm:5.61.1"
     tslib: "npm:2.9.1"
     typedoc: "npm:0.28.20"
     typedoc-plugin-markdown: "npm:4.14.1"
@@ -5602,9 +5602,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:5.60.2":
-  version: 5.60.2
-  resolution: "svelte@npm:5.60.2"
+"svelte@npm:5.61.1":
+  version: 5.61.1
+  resolution: "svelte@npm:5.61.1"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -5621,7 +5621,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/61133a9f30ee92f5fe498e19c924d35a5be675bde718be596712c2f1dec6aa5ad8f86b8cf57b0433a1189c9418d616c001afa2c027cfd70308fb4f9b87a11c9d
+  checksum: 10c0/f96550719feb17142e2a870d12cb9963b428bbc2333685f0c66299a06da3a5700bc5a202904a33acd8d32518bf19805747b4223e0dc39ed73064e781aa59c1a1
   languageName: node
   linkType: hard
 
