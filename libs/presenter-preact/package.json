@@ -1,6 +1,6 @@
 {
     "name": "@pixel-brewery/presenter-preact",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "type": "module",
     "description": "Preact adapter for Pixel Brewery Presenter: presenter lifecycle hooks, signal subscriptions and DOM command binding on Preact Signals.",
     "license": "MIT",
@@ -19,9 +19,9 @@
         "!**/*.tsbuildinfo"
     ],
     "dependencies": {
-        "@pixel-brewery/presenter-browser": "0.1.4",
-        "@pixel-brewery/presenter-core": "0.1.4",
-        "@pixel-brewery/presenter-signals": "0.1.4"
+        "@pixel-brewery/presenter-browser": "0.1.5",
+        "@pixel-brewery/presenter-core": "0.1.5",
+        "@pixel-brewery/presenter-signals": "0.1.5"
     },
     "peerDependencies": {
         "@preact/signals": "^2.0.0",
