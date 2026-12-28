@@ -2089,8 +2089,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-angular@workspace:libs/presenter-angular"
   dependencies:
-    "@pixel-brewery/presenter-browser": "npm:0.1.5"
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
+    "@pixel-brewery/presenter-browser": "npm:0.1.6"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
   peerDependencies:
     "@angular/common": ^22.0.0
     "@angular/core": ^22.0.0
@@ -2098,15 +2098,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@pixel-brewery/presenter-browser@npm:0.1.5, @pixel-brewery/presenter-browser@workspace:libs/presenter-browser":
+"@pixel-brewery/presenter-browser@npm:0.1.6, @pixel-brewery/presenter-browser@workspace:libs/presenter-browser":
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-browser@workspace:libs/presenter-browser"
   dependencies:
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
   languageName: unknown
   linkType: soft
 
-"@pixel-brewery/presenter-core@npm:0.1.5, @pixel-brewery/presenter-core@workspace:libs/presenter-core":
+"@pixel-brewery/presenter-core@npm:0.1.6, @pixel-brewery/presenter-core@workspace:libs/presenter-core":
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-core@workspace:libs/presenter-core"
   dependencies:
@@ -2120,9 +2120,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-preact@workspace:libs/presenter-preact"
   dependencies:
-    "@pixel-brewery/presenter-browser": "npm:0.1.5"
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
-    "@pixel-brewery/presenter-signals": "npm:0.1.5"
+    "@pixel-brewery/presenter-browser": "npm:0.1.6"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
+    "@pixel-brewery/presenter-signals": "npm:0.1.6"
   peerDependencies:
     "@preact/signals": ^2.0.0
     preact: ^10.25.0 || ^11.0.0
@@ -2134,9 +2134,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-react@workspace:libs/presenter-react"
   dependencies:
-    "@pixel-brewery/presenter-browser": "npm:0.1.5"
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
-    "@pixel-brewery/presenter-signals": "npm:0.1.5"
+    "@pixel-brewery/presenter-browser": "npm:0.1.6"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
+    "@pixel-brewery/presenter-signals": "npm:0.1.6"
     "@preact/signals-core": "npm:^1.15.0"
   peerDependencies:
     react: ^19.0.0
@@ -2144,11 +2144,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@pixel-brewery/presenter-signals@npm:0.1.5, @pixel-brewery/presenter-signals@workspace:libs/presenter-signals":
+"@pixel-brewery/presenter-signals@npm:0.1.6, @pixel-brewery/presenter-signals@workspace:libs/presenter-signals":
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-signals@workspace:libs/presenter-signals"
   dependencies:
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
     "@preact/signals-core": "npm:^1.15.0"
   languageName: unknown
   linkType: soft
@@ -2157,9 +2157,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-svelte@workspace:libs/presenter-svelte"
   dependencies:
-    "@pixel-brewery/presenter-browser": "npm:0.1.5"
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
-    "@pixel-brewery/presenter-signals": "npm:0.1.5"
+    "@pixel-brewery/presenter-browser": "npm:0.1.6"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
+    "@pixel-brewery/presenter-signals": "npm:0.1.6"
     "@preact/signals-core": "npm:^1.15.0"
   peerDependencies:
     rxjs: ^7.8.0
@@ -2171,8 +2171,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/presenter-vue@workspace:libs/presenter-vue"
   dependencies:
-    "@pixel-brewery/presenter-browser": "npm:0.1.5"
-    "@pixel-brewery/presenter-core": "npm:0.1.5"
+    "@pixel-brewery/presenter-browser": "npm:0.1.6"
+    "@pixel-brewery/presenter-core": "npm:0.1.6"
   peerDependencies:
     rxjs: ^7.8.0
     vue: ^3.5.0
