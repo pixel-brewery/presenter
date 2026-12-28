@@ -2218,7 +2218,7 @@ __metadata:
     "@pixel-brewery/mosaik-themes": "npm:0.1.261"
     "@preact/signals": "npm:2.12.0"
     "@preact/signals-core": "npm:1.15.0"
-    "@sveltejs/vite-plugin-svelte": "npm:7.3.3"
+    "@sveltejs/vite-plugin-svelte": "npm:7.4.0"
     "@types/node": "npm:26.6.12"
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
@@ -2232,7 +2232,7 @@ __metadata:
     react-dom: "npm:19.3.1"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.2"
-    svelte: "npm:5.61.1"
+    svelte: "npm:5.63.0"
     tslib: "npm:2.9.1"
     typedoc: "npm:0.28.20"
     typedoc-plugin-markdown: "npm:4.14.1"
@@ -2436,16 +2436,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/vite-plugin-svelte@npm:7.3.3":
-  version: 7.3.3
-  resolution: "@sveltejs/vite-plugin-svelte@npm:7.3.3"
+"@sveltejs/vite-plugin-svelte@npm:7.4.0":
+  version: 7.4.0
+  resolution: "@sveltejs/vite-plugin-svelte@npm:7.4.0"
   dependencies:
     obug: "npm:^3.0.0"
     vitefu: "npm:^1.1.2"
   peerDependencies:
     svelte: ^5.46.4
     vite: ^8.0.0-beta.7 || ^8.0.0
-  checksum: 10c0/a096ca6275e7a2626dda17194e6afee6c33d9755d8bec56be83f47d66da7fc250ef04e9d5eeda49b2278f3fba6f69e4ffeb945bf4975e723cb8291721c97c5f9
+  checksum: 10c0/3d1963e141888ee0e9201f3a6f2a4d857e58709f093c871e9b4d66091f5dcff1b9e9da69656d934d26af018141e1e0ffaf5e404bc48c3ddcb2c8d9c0be3939c7
   languageName: node
   linkType: hard
 
@@ -3181,13 +3181,6 @@ __metadata:
   version: 1.0.4
   resolution: "clone@npm:1.0.4"
   checksum: 10c0/2176952b3649293473999a95d7bebfc9dc96410f6cbd3d2595cf12fd401f63a4bf41a7adbfd3ab2ff09ed60cb9870c58c6acdd18b87767366fabfc163700f13b
-  languageName: node
-  linkType: hard
-
-"clsx@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "clsx@npm:2.1.1"
-  checksum: 10c0/c4c8eb865f8c82baab07e71bfa8897c73454881c4f99d6bc81585aecd7c441746c1399d08363dc096c550cceaf97bd4ce1e8854e1771e9998d9f94c4fe075839
   languageName: node
   linkType: hard
 
@@ -5602,9 +5595,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:5.61.1":
-  version: 5.61.1
-  resolution: "svelte@npm:5.61.1"
+"svelte@npm:5.63.0":
+  version: 5.63.0
+  resolution: "svelte@npm:5.63.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -5613,7 +5606,6 @@ __metadata:
     acorn: "npm:^8.18.0"
     aria-query: "npm:5.3.1"
     axobject-query: "npm:^4.1.0"
-    clsx: "npm:^2.1.1"
     devalue: "npm:^6.0.4"
     esm-env: "npm:^1.2.1"
     esrap: "npm:^2.4.2"
@@ -5621,7 +5613,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/f96550719feb17142e2a870d12cb9963b428bbc2333685f0c66299a06da3a5700bc5a202904a33acd8d32518bf19805747b4223e0dc39ed73064e781aa59c1a1
+  checksum: 10c0/8f7ee0d5b1e4c008d5a27931550a3c6fb5f89662f48e0abce6643e9a9719928dc3db8985f7b10a5e4666855e297550a9f044545ef1f41bd2ee840615d298b2ad
   languageName: node
   linkType: hard
 
